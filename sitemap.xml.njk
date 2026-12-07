@@ -140,14 +140,6 @@ eleventyExcludeFromCollections: true
         <priority>0.9</priority>
     </url>
 
-    <!-- Fund Update -->
-    <url>
-        <loc>https://www.messyvirgo.com/fund-update/</loc>
-        <lastmod>2026-11-21</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
-    </url>
-
     <!-- Blog Posts (articles) -->
     {% for post in collections.blog %}
     <url>
@@ -158,13 +150,4 @@ eleventyExcludeFromCollections: true
     </url>
     {% endfor %}
 
-    <!-- Fund update weeks -->
-    {% for post in collections.fundUpdates %}
-    <url>
-        <loc>https://www.messyvirgo.com{{ post.url }}</loc>
-        <lastmod>{{ post.date | htmlDateString }}</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.85</priority>
-    </url>
-    {% endfor %}
 </urlset>
