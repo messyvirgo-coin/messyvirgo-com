@@ -105,28 +105,6 @@ Open <http://localhost:3000> or <http://localhost:8080> in your browser.
 - **Optional serif:** the Tailwind **`.font-serif`** utility still maps to **Playfair Display** for rare intentional use; do not use it for standard page titles unless there is a specific reason.
 - After changing Tailwind classes in HTML/NJK/MD, run **`npm run build:css`** (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
 
-## Fund / Signal updates (weekly)
-
-Automated weekly **Fund Reports** from Messy Virgo live data (shared week regime path; per-fund strips, Chair notes, and cash/base book posture):
-
-```bash
-npm run fund-update:draft -- --date 2026-07-23     # preview under /drafts/
-npm run fund-update:publish -- --date 2026-07-23   # write /updates/ archive
-npm run fund-update:publish -- --date 2026-07-23 --promote  # promote approved draft
-npm run fund-update:publish -- --no-cli            # API-only (degraded; CI)
-npm run build
-```
-
-Full week-story fetch pins `@messyvirgo/cli@0.50.0` and needs `MESSYVIRGO_ACCESS_TOKEN` in the environment. `MESSYVIRGO_API_URL` is optional and defaults to `https://api.messyvirgo.com`. Headless auth, success checks, and the draft-PR stop are in `.cursor/skills/messyvirgo-publish-fund-update/SKILL.md` (section “Cloud agent / headless run”).
-
-- **Archive:** date list at the bottom of each fund-update week (and on `/fund-update/`)
-- **Archived week:** `/updates/YYYY/MM/messy-fund-update-week-of-YYYY-MM-DD/` (snapshot in `_blog/_snapshots/`)
-- **Draft preview:** `/drafts/fund-update-week-of-YYYY-MM-DD/`
-- **Live mirror:** `/fund-update/` (always current at build time)
-- **Fund updates** links in nav/home resolve automatically from `collections.fundUpdates` — no nav patching step
-
-Agent skill: `.cursor/skills/messyvirgo-publish-fund-update/SKILL.md`
-
 ## Blog Posts
 
 Create new posts in `_blog/_posts/` using format `YYYY-MM-DD-title.md`:

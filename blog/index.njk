@@ -9,7 +9,7 @@ permalink: /blog/index.html
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog | Messy Virgo Coin ($MESSY) - AI Agent Token on Base</title>
     <meta name="title" content="Blog | Messy Virgo Coin ($MESSY) - AI Agent Token on Base">
-    <meta name="description" content="Long-form MESSY articles on AI-native funds, research architecture, and DeFi — separate from weekly Fund update snapshots at /updates/.">
+    <meta name="description" content="Long-form MESSY articles on AI-native funds, research architecture, and DeFi.">
     <meta name="keywords" content="MESSY blog, AI agents, DeFi, autonomous trading, crypto insights">
     <meta name="robots" content="index, follow">
     
@@ -58,17 +58,12 @@ permalink: /blog/index.html
         <!-- Header Section -->
         <section class="mv-page-header mb-12">
             <h1 class="text-gradient mb-4">The MESSY Blog</h1>
-            <p class="max-w-3xl mx-auto">Long-form articles on AI agents, autonomous fund management, and the future of DeFi. Weekly Fund update snapshots live separately under <a href="{{ collections.fundUpdates[0].url if collections.fundUpdates.length else '/fund-update/' }}" class="text-pink-400 hover:text-pink-300 transition">Fund updates</a>.</p>
+            <p class="max-w-3xl mx-auto">Long-form articles on AI agents, autonomous fund management, and the future of DeFi.</p>
         </section>
 
         <!-- Proof track (Fund updates + Build log — not mixed into article grid) -->
         <section class="mb-14" aria-label="Proof track">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <a href="{{ collections.fundUpdates[0].url if collections.fundUpdates.length else '/fund-update/' }}" class="mv-card glassmorphism rounded-lg p-6 text-left border border-white/10 hover:border-pink-400/30 hover:shadow-lg hover:shadow-pink-500/20 transition flex flex-col group">
-                    <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Fund updates</p>
-                    <p class="text-sm text-gray-400 flex-1">Weekly snapshot of pre-live testing Funds, macro regime, narratives, and council decisions.</p>
-                    <span class="mt-4 text-sm font-semibold text-pink-400 group-hover:text-pink-300 transition">Open latest →</span>
-                </a>
+            <div class="grid grid-cols-1 max-w-xl gap-8">
                 <a href="/buildlog.html" class="mv-card glassmorphism rounded-lg p-6 text-left border border-white/10 hover:border-pink-400/30 hover:shadow-lg hover:shadow-pink-500/20 transition flex flex-col group">
                     <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Build log</p>
                     <p class="text-sm text-gray-400 flex-1">Monthly notes on shipped tools, pipeline milestones and agent stack progress.</p>

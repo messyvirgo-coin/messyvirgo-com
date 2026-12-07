@@ -4,11 +4,8 @@
 {% set isToken = currentUrl == '/messy-virgo-coin.html' %}
 {% set isLitepaper = currentUrl == '/litepaper.html' %}
 {% set isBuildlog = currentUrl == '/buildlog.html' %}
-{% set isFundUpdateWeek = currentUrl.startsWith('/updates/') and currentUrl != '/updates/' %}
-{% set isLiveFundUpdate = currentUrl == '/fund-update/' %}
 {% set isBlog = currentUrl == '/blog/' or currentUrl.startsWith('/blog/') %}
-{% set isUpdates = isBuildlog or isFundUpdateWeek or isLiveFundUpdate or isBlog %}
-{% set latestUpdateUrl = collections.fundUpdates[0].url if collections.fundUpdates.length else '/fund-update/' %}
+{% set isUpdates = isBuildlog or isBlog %}
 {% set isTrust = (currentUrl == '/founder-profiles.html') or (currentUrl == '/treasury.html') or (currentUrl == '/association.html') %}
 {% set swapUrl = 'https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6' %}
 {% set appUrl = 'https://app.messyvirgo.com/' %}
@@ -30,8 +27,7 @@
             </svg>
           </button>
           <div class="dropdown-menu absolute left-0 mt-2 pt-2 w-52 rounded-lg border border-white/10 bg-gray-900/95 backdrop-blur shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-opacity transition-visibility duration-200">
-            <a href="{{ latestUpdateUrl }}" class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-pink-400 transition rounded-t-lg{% if isFundUpdateWeek or isLiveFundUpdate %} text-pink-400 font-semibold{% endif %}">Fund updates</a>
-            <a href="/buildlog.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-pink-400 transition{% if isBuildlog %} text-pink-400 font-semibold{% endif %}">Build Log</a>
+            <a href="/buildlog.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-pink-400 transition rounded-t-lg{% if isBuildlog %} text-pink-400 font-semibold{% endif %}">Build Log</a>
             <a href="/blog/" class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-pink-400 transition rounded-b-lg{% if isBlog %} text-pink-400{% endif %}">Blog</a>
           </div>
         </div>
@@ -81,7 +77,6 @@
     <a href="/" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Home</a>
     <div class="border-t border-white/10"></div>
     <div class="px-5 pt-4 pb-1 text-xs uppercase tracking-wider text-gray-500">Latest Update</div>
-    <a href="{{ latestUpdateUrl }}" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Fund updates</a>
     <a href="/buildlog.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Build Log</a>
     <a href="/blog/" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Blog</a>
     <div class="border-t border-white/10"></div>
