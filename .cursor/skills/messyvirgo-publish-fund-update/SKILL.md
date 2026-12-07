@@ -234,4 +234,4 @@ Commit only `_drafts/YYYY-MM-DD-messy-fund-update.snapshot.json` and `_drafts/fu
 
 - Long-form articles: `.cursor/skills/publish-blog-post/SKILL.md`
 - Conventions: `_blog/README.md`, `README.md` § Fund / Signal updates
-- Weekly build logs: `.cursor/skills/messyvirgo-weekly-buildlog/SKILL.md`
+- Monthly build logs: `.cursor/skills/messyvirgo-weekly-buildlog/SKILL.md` (folder name kept)
