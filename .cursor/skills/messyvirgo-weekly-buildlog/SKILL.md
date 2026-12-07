@@ -35,13 +35,13 @@ Prefer this shape (freeform ok if sections are obvious):
 1. Month line: `Month of <Month> <YYYY>`.
 2. **Marketing**, **Business & Operations**, and, when the month reports on Fund OS, **Founders' project: Fund OS**. Follow the 9 November 2026 quality standard in `docs/weekly-build-log-runbook.md`. Do not restate it differently.
 
-Inventory first: one source per bullet, from go-records, the X post log, the clip plan, merged pull requests in `messyvirgo-coin/messyvirgo-platform`, `messyvirgo-coin/messyvirgo-com`, and `MessyFranco/Dashboard`, product and ops files of the month, and the Fund Update snapshots inside the month. Only verified claims. Do not embellish a pull request title. Verify a product price or scope on the live endpoint.
+Inventory first: one source per bullet, from go-records, the X post log, the clip plan, merged pull requests in `messyvirgo-coin/messyvirgo-platform`, `messyvirgo-coin/messyvirgo-com`, and `MessyFranco/Dashboard`, and product and ops files of the month. Only verified claims. Do not embellish a pull request title. Verify a product price or scope on the live endpoint.
 
 Every bullet names a concrete change or finding and why it matters to readers or holders. About 26 to 31 words is fine. Substance beats brevity. About four bullets per section is the target, not a quota. Fewer strong bullets beat four weak ones.
 
 Forbidden: activity counts (for example "we posted six" of anything), cleanup notes, single-ticker screening filler, and padding. No em dash. Do not use the name Franco in a new entry. Do not write `pp`.
 
-Marketing is real marketing, including internal process improvements (video format, independent quality checks, the reach method). Business & Operations is product and operations, including the x402 Token Checker and x402 products (Messy Virgo products, not marketing), the website, the Fund Update, and tools. Founders' project: Fund OS is process changes from `messyvirgo-coin/messyvirgo-platform`, described by effect, never performance.
+Marketing is real marketing, including internal process improvements (video format, independent quality checks, the reach method). Business & Operations is product and operations, including the x402 Token Checker and x402 products (Messy Virgo products, not marketing), the website, and tools. Founders' project: Fund OS is process changes from `messyvirgo-coin/messyvirgo-platform`, described by effect, never performance. Do not write a Fund Update into a new entry.
 
 Exclusions, and only these: credentials and keys; server, security, and access details; exact Token Checker scoring logic; Fund OS performance; Raid2Earn; volume bots; wallets; BANG LULU; contract or private legal matters; the name Franco in a new entry; `pp`. Do not be more cautious than that.
 
@@ -51,17 +51,13 @@ If the month line is missing, use the calendar month that ended before the first
 
 ## Ownership
 
-Leave the top notice and this sentence exactly as they are. Do not add a second copy.
+Leave the notice already on the page unchanged. Do not add a second copy. Do not repeat that notice in a new entry.
 
-> Earlier editions of this Build Log were corrected on 28 October 2026 so that Fund OS is no longer described as work by Messy Virgo.
-
-> Fund OS is developed independently by the founders Franco and Michael. Messy Virgo reports on it and publishes the weekly Fund Update. Messy Virgo did not develop Fund OS and holds no rights to it. A licence for the association has not been decided.
-
-Never describe Fund OS, the platform, the CLI, the Regime Engine, the Fund Engine, the screener, or the stack as Messy Virgo work. Do not say Messy Virgo built, shipped, developed, ran, financed, or owns them. Reporting is allowed only in the third person, for example "the founders' Fund OS". Messy Virgo may record that it published the weekly Fund Update or posted about it.
+Never describe Fund OS, the platform, the CLI, the Regime Engine, the Fund Engine, the screener, or the stack as Messy Virgo work. Do not say Messy Virgo built, shipped, developed, ran, financed, or owns them. Reporting is allowed only in the third person, for example "the founders' Fund OS".
 
 Do not add a Product Development section. Fund OS process changes go in a block headed exactly `Founders' project: Fund OS`, in the third person, described by effect, never performance. x402 products go under Business & Operations. Internal marketing process improvements go under Marketing. Filters: `docs/weekly-build-log-runbook.md`.
 
-If a public fund snapshot's meeting total does not equal the sum of its outcome counts, publish only the total, or omit the figures. Do not invent the missing outcomes. Do not fill gaps in a numbered card series.
+Do not fill gaps in a numbered card series.
 
 ## Section order inside each entry
 
