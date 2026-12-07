@@ -46,7 +46,7 @@ Open <http://localhost:3000> or <http://localhost:8080> in your browser.
 - **Treasury, Safes & Vesting** (`about/treasury.html` → `/treasury.html`) – Safe custody explainer, six-wallet table, interactive vesting chart and allocation schedule, monthly treasury movements
 - **Governance & association** (`about/association.html` → `/association.html`) – Association overview and how governance connects to treasury
 - **Token** (`messy-virgo-coin.html` → `/messy-virgo-coin`) – Token FAQ and links into treasury for verification
-- **Build Log** (`buildlog.html`) – Weekly progress tracker with searchable, filterable entries
+- **Build Log** (`buildlog.html`) – Monthly progress notes, one entry per calendar month
 - **Founder Profiles** (`founder-profiles.html`) – Team member profiles and backgrounds
 - **Blog** (`blog/index.njk`) – Blog posts powered by Eleventy
 
