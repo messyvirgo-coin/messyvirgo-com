@@ -12,6 +12,7 @@
 {% set isTrust = (currentUrl == '/founder-profiles.html') or (currentUrl == '/treasury.html') or (currentUrl == '/association.html') %}
 {% set swapUrl = 'https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6' %}
 {% set appUrl = 'https://app.messyvirgo.com/' %}
+{% set rewindUrl = 'https://rewind.messyvirgo.com/' %}
 
 <nav id="navbar" class="glassmorphism shadow-lg">
   <div class="max-w-7xl mx-auto px-4">
@@ -37,6 +38,7 @@
         </div>
 
         <a href="/messy-virgo-coin.html" class="text-gray-300 hover:text-pink-400 transition{% if isToken %} text-pink-400{% endif %}">Token</a>
+        <a href="{{ rewindUrl }}" target="_blank" rel="noopener" class="text-gray-300 hover:text-pink-400 transition">Rewind</a>
 
         <div class="relative group">
           <button type="button" class="text-gray-300 hover:text-pink-400 transition inline-flex items-center gap-1{% if isTrust %} text-pink-400 hover:text-pink-300{% endif %}" aria-haspopup="true" aria-label="Trust menu">
@@ -86,6 +88,7 @@
     <a href="/blog/" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Blog</a>
     <div class="border-t border-white/10"></div>
     <a href="/messy-virgo-coin.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Token</a>
+    <a href="{{ rewindUrl }}" target="_blank" rel="noopener" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Rewind: your 2026 wallet, the film</a>
     <div class="border-t border-white/10"></div>
     <div class="px-5 pt-4 pb-1 text-xs uppercase tracking-wider text-gray-500">Trust</div>
     <a href="/treasury.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Safes &amp; Vesting</a>
