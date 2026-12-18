@@ -303,7 +303,7 @@ Our architecture is designed to support an incremental, risk‑controlled roadma
 - **Phase 2 – Research (Target: Q1 2026)**: turn playbooks into signals, dashboards, and due‑diligence tools; Messy learns from structured data and real market behavior.
 - **Phase 3 – Execution (Target: Q3 2026+)**: route a controlled share of capital through on‑chain strategies powered by Messy’s models, with human oversight and clear safeguards.
 - **Phase 4 – Governance (2027+)**: gradually hand more control over parameters and capital allocation to the community via on‑chain governance once the stack has proved itself.
-  - Link: [Read the full roadmap in our Litepaper](/litepaper.html)
+  - Link: [Read more on the home page](/)
 
 This post focuses on the “Research” layer of the stack (and the plumbing that makes it reliable).
 
