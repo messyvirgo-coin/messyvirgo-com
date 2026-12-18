@@ -1,0 +1,14 @@
+# HTTP 301s for a host that reads this file. The live site is GitHub Pages,
+# which does not apply _redirects. The same URLs also ship as HTML redirects.
+/fund-update            /buildlog.html   301
+/fund-update/           /buildlog.html   301
+/updates                /buildlog.html   301
+/updates/               /buildlog.html   301
+/updates/*              /buildlog.html   301
+/drafts/fund-update-week-of-*  /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-15/         /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-15/index.html  /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-22/         /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-22/index.html  /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-30/         /buildlog.html  301
+/blog/2026/05/messy-fund-update-week-of-2026-05-30/index.html  /buildlog.html  301
