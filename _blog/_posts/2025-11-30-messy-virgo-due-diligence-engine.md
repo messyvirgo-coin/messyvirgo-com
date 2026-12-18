@@ -181,7 +181,7 @@ Throughout, we remain conservative in how we communicate these capabilities. Thi
 
 ## How This Relates to the Broader Messy Virgo Coin Roadmap
 
-Putting it all together with the litepaper roadmap ([Messy Virgo litepaper](https://www.messyvirgo.com/litepaper)):
+Putting it all together with that roadmap on the [home page](/):
 
 ### Phase 1 – Culture Engine (LIVE)
 

@@ -32,5 +32,5 @@ Public static Eleventy + Tailwind site. Always follow these boundaries and steps
 ## Specialized Skills
 - Blog posts → `publish-blog-post` (images: rule `15`; prose: rule `16`)
 - Weekly Fund / Signal updates → `messyvirgo-publish-fund-update` (URLs under `/updates/`, not `/blog/`)
-- Weekly build logs → `messyvirgo-weekly-buildlog` (prose: rule `16` for bullets; week labels keep HTML en dash)
+- Monthly build logs → `messyvirgo-weekly-buildlog` (skill folder name kept; prose: rule `16` for bullets; new labels are `Month of December 2026`; older week labels keep HTML en dash)
 - General page edits → `messyvirgo-edit-webpage`

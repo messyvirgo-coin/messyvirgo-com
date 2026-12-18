@@ -15,7 +15,7 @@ Technical and crypto-native readers treat dense em-dash punctuation as an AI tel
 
 - **Do not use em dashes (`—` / `&mdash;`) as clause separators.**
 - Prefer periods, commas, colons, parentheses, or a short new sentence.
-- For a same-month week range in build log HTML, use an unspaced en dash (`Week of July 21&ndash;27, 2026`). When the week crosses a month, match the runbook: `Week of September 30, 2026 &ndash; October 4, 2026`. In blog Markdown prefer a simple hyphen (`July 21-27`) unless matching an established HTML pattern.
+- New build log entries use `Month of December 2026`. Do not edit older entries. A same-month week range that is already published keeps an unspaced en dash (`Week of July 21&ndash;27, 2026`). A published week that crosses a month keeps the runbook form `Week of September 30, 2026 &ndash; October 4, 2026`. In blog Markdown prefer a simple hyphen (`July 21-27`) unless matching an established HTML pattern.
 - Do not stack multiple dash asides in one sentence.
 
 ### Avoid

@@ -5,6 +5,10 @@ description: Builds or publishes the weekly Messy Fund Report (Fund / Signal upd
 
 # Publish Messy Fund Report (weekly)
 
+## Retired on the public site
+
+Do not publish a new Fund Update to www.messyvirgo.com. Public Fund Update URLs, including `/fund-update/`, `/fund-updates/`, and `/updates/`, redirect to `/buildlog.html`. Do not add Fund Update links, cards, or sitemap entries back.
+
 ## When this applies
 
 Weekly **Fund Report** / Fund / Signal proof post for the public micro books in `FUNDS` (`scripts/lib/fetch-fund-update-data.js`): week regime, council week strips, Chair notes, book posture, screening. As of 2026-10-22 that list is Guru Lotus `base04`, `base05`, `base06`, Lagoon `lg-base00`, `lg-base01`, `lg-base02`, `safe-lg-rh01`, and paper book `paper-meme`. Closed books stay in `FUNDS` with `until` so older archives still rebuild.
@@ -234,4 +238,4 @@ Commit only `_drafts/YYYY-MM-DD-messy-fund-update.snapshot.json` and `_drafts/fu
 
 - Long-form articles: `.cursor/skills/publish-blog-post/SKILL.md`
 - Conventions: `_blog/README.md`, `README.md` § Fund / Signal updates
-- Weekly build logs: `.cursor/skills/messyvirgo-weekly-buildlog/SKILL.md`
+- Monthly build logs: `.cursor/skills/messyvirgo-weekly-buildlog/SKILL.md` (folder name kept)

@@ -41,12 +41,12 @@ Open <http://localhost:3000> or <http://localhost:8080> in your browser.
 
 ## Pages
 
-- **Home** (`index.html`) – Funds-first routing page: hero, research engine, pre-live testing Funds, proof/updates, verify path, live price chart, and swap (`_includes/partials/home-funds-first.njk`)
-- **Litepaper** (`litepaper.html`) – AI-native fund OS narrative, tokenomics chart, phased roadmap, and trust summary; **Investment Vehicles** lists Guru.fund links (independent of Phase 3 pre-live Funds); **Trust & transparency** links to **Treasury, Safes & Vesting** for custody and vesting detail
+- **Home** (`index.html`) – Hero, updates, institutional layer, live price chart, and swap (`_includes/partials/home-funds-first.njk`)
+- **Litepaper** (`litepaper.html`) – Redirects to `/`. The old page is no longer published.
 - **Treasury, Safes & Vesting** (`about/treasury.html` → `/treasury.html`) – Safe custody explainer, six-wallet table, interactive vesting chart and allocation schedule, monthly treasury movements
 - **Governance & association** (`about/association.html` → `/association.html`) – Association overview and how governance connects to treasury
 - **Token** (`messy-virgo-coin.html` → `/messy-virgo-coin`) – Token FAQ and links into treasury for verification
-- **Build Log** (`buildlog.html`) – Weekly progress tracker with searchable, filterable entries
+- **Build Log** (`buildlog.html`) – Monthly progress notes, one entry per calendar month
 - **Founder Profiles** (`founder-profiles.html`) – Team member profiles and backgrounds
 - **Blog** (`blog/index.njk`) – Blog posts powered by Eleventy
 
@@ -104,28 +104,6 @@ Open <http://localhost:3000> or <http://localhost:8080> in your browser.
 - **Gradient section titles** (and similar): use **`font-bold font-sans tracking-tight text-gradient`** in markup (same treatment as the homepage hero headline).
 - **Optional serif:** the Tailwind **`.font-serif`** utility still maps to **Playfair Display** for rare intentional use; do not use it for standard page titles unless there is a specific reason.
 - After changing Tailwind classes in HTML/NJK/MD, run **`npm run build:css`** (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
-
-## Fund / Signal updates (weekly)
-
-Automated weekly **Fund Reports** from Messy Virgo live data (shared week regime path; per-fund strips, Chair notes, and cash/base book posture):
-
-```bash
-npm run fund-update:draft -- --date 2026-07-23     # preview under /drafts/
-npm run fund-update:publish -- --date 2026-07-23   # write /updates/ archive
-npm run fund-update:publish -- --date 2026-07-23 --promote  # promote approved draft
-npm run fund-update:publish -- --no-cli            # API-only (degraded; CI)
-npm run build
-```
-
-Full week-story fetch pins `@messyvirgo/cli@0.50.0` and needs `MESSYVIRGO_ACCESS_TOKEN` in the environment. `MESSYVIRGO_API_URL` is optional and defaults to `https://api.messyvirgo.com`. Headless auth, success checks, and the draft-PR stop are in `.cursor/skills/messyvirgo-publish-fund-update/SKILL.md` (section “Cloud agent / headless run”).
-
-- **Archive:** date list at the bottom of each fund-update week (and on `/fund-update/`)
-- **Archived week:** `/updates/YYYY/MM/messy-fund-update-week-of-YYYY-MM-DD/` (snapshot in `_blog/_snapshots/`)
-- **Draft preview:** `/drafts/fund-update-week-of-YYYY-MM-DD/`
-- **Live mirror:** `/fund-update/` (always current at build time)
-- **Fund updates** links in nav/home resolve automatically from `collections.fundUpdates` — no nav patching step
-
-Agent skill: `.cursor/skills/messyvirgo-publish-fund-update/SKILL.md`
 
 ## Blog Posts
 

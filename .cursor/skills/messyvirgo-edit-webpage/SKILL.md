@@ -1,6 +1,6 @@
 ---
 name: messyvirgo-edit-webpage
-description: Edit existing Messy Virgo website pages safely while preserving Eleventy, Tailwind, shared CSS, SEO, responsive behavior, and build verification. Use when changing page copy, sections, layout, styling, metadata, navigation, or general website content outside the blog-post and weekly-buildlog specialist workflows.
+description: Edit existing Messy Virgo website pages safely while preserving Eleventy, Tailwind, shared CSS, SEO, responsive behavior, and build verification. Use when changing page copy, sections, layout, styling, metadata, navigation, or general website content outside the blog-post and build-log specialist workflows.
 ---
 
 # Edit Messy Virgo Webpage
@@ -9,7 +9,7 @@ Follow AGENTS.md + `.cursor/rules/` (especially `00`, `10`, `20`). This skill pr
 
 ## First Checks
 1. Identify source file + public URL (respect `permalink` front matter).
-2. Blog post? → use `publish-blog-post`. Weekly build log? → use `messyvirgo-weekly-buildlog`.
+2. Blog post? → use `publish-blog-post`. Build log? → use `messyvirgo-weekly-buildlog` (monthly cadence; folder name kept).
 3. Read nearby/similar pages first for markup & class consistency.
 
 ## Core Edit Rules
