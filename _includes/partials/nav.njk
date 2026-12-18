@@ -2,7 +2,6 @@
 {% set currentUrl = page.url or '' %}
 {% set isHome = currentUrl == '/' %}
 {% set isToken = currentUrl == '/messy-virgo-coin.html' %}
-{% set isLitepaper = currentUrl == '/litepaper.html' %}
 {% set isBuildlog = currentUrl == '/buildlog.html' %}
 {% set isBlog = currentUrl == '/blog/' or currentUrl.startsWith('/blog/') %}
 {% set isUpdates = isBuildlog or isBlog %}
@@ -51,7 +50,6 @@
           </div>
         </div>
 
-        <a href="/litepaper.html" class="text-gray-300 hover:text-pink-400 transition{% if isLitepaper %} text-pink-400{% endif %}">Litepaper</a>
         <div class="flex items-center gap-2">
           <a href="{{ swapUrl }}" target="_blank" rel="noopener noreferrer" class="border border-pink-400/60 text-pink-400 px-4 py-2 rounded-md hover:bg-pink-400/10 hover:border-pink-400 transition text-sm font-semibold">Swap $MESSY</a>
           <a href="{{ appUrl }}" target="_blank" rel="noopener noreferrer" class="bg-pink-500 text-white px-4 py-2 rounded-md hover:bg-pink-600 transition shadow-lg shadow-pink-500/20 text-sm font-semibold">Open App</a>
@@ -90,7 +88,5 @@
     <a href="/association.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Association</a>
     <a href="/founder-profiles.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Founders</a>
     <a href="https://app.solidproof.io/projects/messyvirgo" target="_blank" rel="noopener noreferrer" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">SolidProof</a>
-    <div class="border-t border-white/10"></div>
-    <a href="/litepaper.html" class="block py-3 px-5 text-sm text-gray-300 hover:bg-gray-800">Litepaper</a>
   </div>
 </nav>
