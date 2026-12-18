@@ -41,8 +41,8 @@ Open <http://localhost:3000> or <http://localhost:8080> in your browser.
 
 ## Pages
 
-- **Home** (`index.html`) – Funds-first routing page: hero, research engine, pre-live testing Funds, proof/updates, verify path, live price chart, and swap (`_includes/partials/home-funds-first.njk`)
-- **Litepaper** (`litepaper.html`) – AI-native fund OS narrative, tokenomics chart, phased roadmap, and trust summary; **Investment Vehicles** lists Guru.fund links (independent of Phase 3 pre-live Funds); **Trust & transparency** links to **Treasury, Safes & Vesting** for custody and vesting detail
+- **Home** (`index.html`) – Hero, updates, institutional layer, live price chart, and swap (`_includes/partials/home-funds-first.njk`)
+- **Litepaper** (`litepaper.html`) – Tokenomics chart and trust summary. The vision section still describes an AI-native fund operating system (left for a content decision). The phased roadmap section is removed. **Trust & transparency** links to **Treasury, Safes & Vesting** for custody and vesting detail
 - **Treasury, Safes & Vesting** (`about/treasury.html` → `/treasury.html`) – Safe custody explainer, six-wallet table, interactive vesting chart and allocation schedule, monthly treasury movements
 - **Governance & association** (`about/association.html` → `/association.html`) – Association overview and how governance connects to treasury
 - **Token** (`messy-virgo-coin.html` → `/messy-virgo-coin`) – Token FAQ and links into treasury for verification
