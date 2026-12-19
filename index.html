@@ -1,3 +1,6 @@
+---
+permalink: /
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,6 +37,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/landing.css">
+    <link rel="stylesheet" href="/css/site-nav.css">
 
     <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
     <link rel="icon" type="image/png" sizes="96x96" href="/favicons/favicon-96x96.png">
@@ -114,33 +118,7 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Messy Virgo home"><img src="/images/landing/messy-logo.png" alt="Messy Virgo logo" width="38" height="38"><span>Messy <b>Virgo</b></span></a>
-    <nav class="main" aria-label="Main">
-      <a href="#community">Community</a>
-      <a href="#tools">Tools</a>
-      <a href="#why-messy">Why $MESSY</a>
-      <a href="#buy">Buy $MESSY</a>
-      <a href="#proof">Proof</a>
-    </nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <a class="btn btn-pink" href="https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6" target="_blank" rel="noopener noreferrer">Buy $MESSY</a>
-  </div>
-  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
-    <a href="#community">Community</a>
-    <a href="#tools">Tools</a>
-    <a href="#why-messy">Why $MESSY</a>
-    <a href="#buy">Buy $MESSY</a>
-    <a href="#proof">Proof</a>
-    <a href="/messy-virgo-coin.html">Token</a>
-    <a href="/blog/">Blog</a>
-    <a href="/founder-profiles.html">Founders</a>
-    <a href="/buildlog.html">Build log</a>
-  </nav>
-</header>
+{% include "partials/nav.njk" %}
 
 <main id="main">
 <!-- Hero artwork drop-in paths (1:1 swap, no CSS or markup changes): images/landing/hero-desktop.jpg (2400x1350 target) and images/landing/hero-mobile.jpg -->
@@ -306,18 +284,16 @@
         </div>
         <div class="note">Set slippage to 4.95% on Aerodrome. <a href="https://basescan.org/token/0x09f87f948c88848363b124c9099cbb58e4cc7cb6" target="_blank" rel="noopener noreferrer">View on BaseScan →</a></div>
       </div>
-      <a class="chart" href="https://www.dextools.io/app/en/token/messy" target="_blank" rel="noopener noreferrer" aria-label="Open the $MESSY chart on DexTools">
-        <img src="/images/landing/community-pier.jpg" alt="" width="1280" height="720">
-        <div class="inner">
-          <div class="top-row"><span class="pill"><i></i>MESSY/WETH · Base</span><span class="pill">DexTools</span></div>
-          <svg class="spark" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">
-            <defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f59e0b" stop-opacity=".5"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></linearGradient></defs>
-            <path d="M0 110 L30 100 L60 108 L90 84 L120 92 L150 70 L180 78 L210 60 L240 66 L270 48 L300 56 L330 38 L360 44 L400 26 L400 150 L0 150 Z" fill="url(#sg)"/>
-            <path d="M0 110 L30 100 L60 108 L90 84 L120 92 L150 70 L180 78 L210 60 L240 66 L270 48 L300 56 L330 38 L360 44 L400 26" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round"/>
-          </svg>
-          <div class="bottom-row"><div><strong>$MESSY chart</strong><span>Illustration only. Open the live chart.</span></div><span class="open">DexTools ↗</span></div>
-        </div>
-      </a>
+      <div class="chart-live">
+        <iframe
+          src="https://www.geckoterminal.com/base/pools/0xebe3e212ee559268c80fd16a518f078c04480157?embed=1&amp;info=0&amp;swaps=0&amp;light_chart=0&amp;chart_type=price&amp;resolution=4h&amp;bg_color=111827"
+          title="$MESSY / WETH live chart on GeckoTerminal"
+          loading="lazy"
+          allow="clipboard-write"
+          width="100%"
+          height="400"></iframe>
+        <a class="chart-live-link" href="https://www.dextools.io/app/en/token/messy" target="_blank" rel="noopener noreferrer">Open full chart on DexTools ↗</a>
+      </div>
     </div>
   </div>
 </section>
@@ -351,6 +327,7 @@
     </div>
   </div>
 </footer>
+<script src="/js/site-nav.js" defer></script>
 <script src="/js/landing.js" defer></script>
 </body>
 </html>
