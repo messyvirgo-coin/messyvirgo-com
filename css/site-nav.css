@@ -1,5 +1,14 @@
 /* Shared Messy Virgo header. Loaded on the homepage and every subpage. */
 
+html,
+body {
+  overflow-x: clip;
+}
+
+a[href^="https://basescan.org/"].text-pink-400:not(.block) {
+  white-space: nowrap;
+}
+
 #navbar.site-header,
 .site-header {
   position: sticky;
@@ -185,8 +194,11 @@
 
 .site-menu-btn {
   display: none;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  box-sizing: border-box;
   margin-left: auto;
   padding: 0;
   border: 1px solid rgba(251, 191, 36, 0.38);
@@ -237,6 +249,10 @@
     padding: 8px 16px 14px;
     background: #0b0a18;
     border-top: 1px solid rgba(255, 255, 255, 0.11);
+    max-height: calc(100dvh - 63px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
   }
 
   .site-mobile-nav.is-open { display: flex; }
@@ -268,4 +284,21 @@
   }
 
   .site-mobile-nav a[aria-current="page"] { color: #fbbf24; }
+
+  .site-mobile-nav .site-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 14px;
+  }
+
+  .site-mobile-nav .site-btn-ghost {
+    border: 1px solid rgba(251, 191, 36, 0.34);
+  }
+
+  .site-mobile-nav .site-btn-primary,
+  .site-mobile-nav .site-btn-cta {
+    border: 0;
+  }
 }
