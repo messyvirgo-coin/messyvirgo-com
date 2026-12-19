@@ -130,6 +130,11 @@
   display: grid;
 }
 
+.site-drop-end .site-drop-menu {
+  left: auto;
+  right: 0;
+}
+
 .site-drop-menu a {
   display: block;
   padding: 9px 10px;

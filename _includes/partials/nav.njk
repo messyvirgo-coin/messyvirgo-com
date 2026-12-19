@@ -1,5 +1,6 @@
 {# Shared site navigation in the Messy Virgo landing look. #}
 {% set currentUrl = page.url or '' %}
+{% set isHome = currentUrl == '/' %}
 {% set isTools = currentUrl == '/tools.html' %}
 {% set isToken = currentUrl == '/messy-virgo-coin.html' %}
 {% set isBuildlog = currentUrl == '/buildlog.html' %}
@@ -21,14 +22,7 @@
     </a>
 
     <nav class="site-nav" aria-label="Main">
-      <div class="site-drop{% if isTrust %} is-current{% endif %}">
-        <button type="button" class="site-drop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="trust-menu">Trust</button>
-        <div class="site-drop-menu" id="trust-menu">
-          <a href="/association.html"{% if isAssociation %} aria-current="page"{% endif %}>Association</a>
-          <a href="/treasury.html"{% if isTreasury %} aria-current="page"{% endif %}>Safes &amp; Vesting</a>
-          <a href="/founder-profiles.html"{% if isFounders %} aria-current="page"{% endif %}>Founders</a>
-        </div>
-      </div>
+      <a href="/"{% if isHome %} aria-current="page"{% endif %}>Home</a>
 
       <div class="site-drop{% if isUpdates %} is-current{% endif %}">
         <button type="button" class="site-drop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="updates-menu">Updates</button>
@@ -41,6 +35,15 @@
       <a href="/tools.html"{% if isTools %} aria-current="page"{% endif %}>Tools</a>
       <a href="/messy-virgo-coin.html"{% if isToken %} aria-current="page"{% endif %}>Token</a>
       <a href="{{ rewindUrl }}" target="_blank" rel="noopener noreferrer">Rewind</a>
+
+      <div class="site-drop site-drop-end{% if isTrust %} is-current{% endif %}">
+        <button type="button" class="site-drop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="trust-menu">Trust</button>
+        <div class="site-drop-menu" id="trust-menu">
+          <a href="/association.html"{% if isAssociation %} aria-current="page"{% endif %}>Association</a>
+          <a href="/treasury.html"{% if isTreasury %} aria-current="page"{% endif %}>Safes &amp; Vesting</a>
+          <a href="/founder-profiles.html"{% if isFounders %} aria-current="page"{% endif %}>Founders</a>
+        </div>
+      </div>
     </nav>
 
     <div class="site-header-cta">
@@ -58,15 +61,16 @@
       <a class="site-btn site-btn-ghost" href="{{ swapUrl }}" target="_blank" rel="noopener noreferrer">Swap $MESSY</a>
       <a class="site-btn site-btn-cta" href="{{ appUrl }}" target="_blank" rel="noopener noreferrer">Open App</a>
     </div>
-    <p class="site-mobile-label">Trust</p>
-    <a href="/association.html"{% if isAssociation %} aria-current="page"{% endif %}>Association</a>
-    <a href="/treasury.html"{% if isTreasury %} aria-current="page"{% endif %}>Safes &amp; Vesting</a>
-    <a href="/founder-profiles.html"{% if isFounders %} aria-current="page"{% endif %}>Founders</a>
+    <a href="/"{% if isHome %} aria-current="page"{% endif %}>Home</a>
     <p class="site-mobile-label">Updates</p>
     <a href="/buildlog.html"{% if isBuildlog %} aria-current="page"{% endif %}>Build Log</a>
     <a href="/blog/"{% if isBlog %} aria-current="page"{% endif %}>Blog</a>
     <a href="/tools.html"{% if isTools %} aria-current="page"{% endif %}>Tools</a>
     <a href="/messy-virgo-coin.html"{% if isToken %} aria-current="page"{% endif %}>Token</a>
     <a href="{{ rewindUrl }}" target="_blank" rel="noopener noreferrer">Rewind</a>
+    <p class="site-mobile-label">Trust</p>
+    <a href="/association.html"{% if isAssociation %} aria-current="page"{% endif %}>Association</a>
+    <a href="/treasury.html"{% if isTreasury %} aria-current="page"{% endif %}>Safes &amp; Vesting</a>
+    <a href="/founder-profiles.html"{% if isFounders %} aria-current="page"{% endif %}>Founders</a>
   </nav>
 </header>
