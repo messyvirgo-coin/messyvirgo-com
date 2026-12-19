@@ -19,3 +19,11 @@
 /litepaper.html         /   301!
 /litepaper              /   301!
 /litepaper/             /   301!
+/tools                  /tools.html  301
+/tools/                 /tools.html  301
+/dapps/crypto-token-technical-analysis.html     /tools.html  301
+/dapps/crypto-macro-economics-report.html       /tools.html  301
+/dapps/crypto-token-social-signals.html         /tools.html  301
+/dapps/crypto-token-security-signals.html       /tools.html  301
+/dapps/crypto-token-performance-signals.html    /tools.html  301
+/dapps/market-vibe-daily-base-app.html          /tools.html  301

@@ -2,8 +2,8 @@
 title: "Worth the Trip: Impressions from the Emirates"
 seoTitle: "Messy Virgo in the Emirates: Trip Notes"
 date: 2026-10-24
-description: "A week in Dubai, Abu Dhabi and Ras Al Khaimah meeting the local AI and crypto scene. Strong feedback on Messy Virgo and Fund OS, and a clear signal that the product now needs its own foundation."
-tags: [messy-virgo, fund-os, ai-funds, community, uae]
+description: "A week in Dubai, Abu Dhabi and Ras Al Khaimah meeting the local AI and crypto scene, with strong feedback on Messy Virgo."
+tags: [messy-virgo, community, uae]
 layout: post.njk
 permalink: /blog/{{ page.date | dateFilter }}/{{ title | slugify }}/index.html
 ---
@@ -36,17 +36,17 @@ I met a lot of people who actually move things in this ecosystem, and some of th
 
 ![Reception at RAK ICC in Ras Al Khaimah.](/images/blog/emirates-trip-rak-icc.jpg)
 
-On Messy Virgo and Fund OS, the feedback was consistently positive. I will be honest: I had braced for polite nodding. Instead, people asked specific follow-up questions. That kind of interest you do not mistake.
+On Messy Virgo, the feedback was consistently positive. I will be honest: I had braced for polite nodding. Instead, people asked specific follow-up questions. That kind of interest you do not mistake.
 
 ---
 
 ## What Stays With Me
 
-The positive feedback does not change the core finding: we still have big steps ahead. Messy Virgo and especially Fund OS have potential, but the current setup is not built for it yet.
+The positive feedback does not change the core finding: we still have big steps ahead. Messy Virgo has potential, but the current setup is not built for the next product step yet.
 
 One thing stood out. Nearly everyone we talked to cleanly separates a token community from a software product. Both are legitimate, and each needs its own foundation. That matches our own view. In its current form, our setup essentially carries the community and open-source side. The product side does not rest on the same foundation yet.
 
-That is the uncomfortable part of this trip: we got exactly the validation we wanted, and the validation says **now build the product**. Fund OS has so far grown out of conviction and a lot of personal initiative. Growing it further will take more than that.
+That is the uncomfortable part of this trip: we got exactly the validation we wanted, and the validation says **now build the product**. The community side is in place. Growing the product further will take more than conviction and personal initiative.
 
 ---
 

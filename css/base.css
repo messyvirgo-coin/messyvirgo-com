@@ -806,6 +806,34 @@ footer a:focus-visible {
     z-index: 10;
 }
 
+/* Accessible archive blocks on compacted subpages */
+.mv-archive {
+    border: 1px solid var(--mv-glass-border);
+    background: var(--mv-glass-bg);
+    border-radius: var(--mv-border-radius-lg);
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0 0;
+}
+.mv-archive > summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #f9a8d4;
+    list-style: none;
+}
+.mv-archive > summary::-webkit-details-marker {
+    display: none;
+}
+.mv-archive > summary::before {
+    content: "+ ";
+    color: #ff69b4;
+}
+.mv-archive[open] > summary::before {
+    content: "− ";
+}
+.mv-archive .buildlog-entry {
+    margin-top: 1.25rem;
+}
+
 /* Modal Styles (used on front page) */
 .modal {
     position: fixed;
