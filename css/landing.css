@@ -272,8 +272,19 @@ section { position: relative; }
 
 .sec-head p { margin: 0; color: var(--muted); font-size: 18px; }
 
+.split-head {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.split-head .sec-head {
+  max-width: none;
+  margin-bottom: 0;
+}
+
 .section-art {
-  margin: 0 0 28px;
+  margin: 0;
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -767,6 +778,28 @@ footer.site a:hover { color: #fff; }
 
 footer.site .links { display: flex; gap: 18px; flex-wrap: wrap; }
 
+@media (min-width: 900px) {
+  #community.sec,
+  #tools.sec { padding: 36px 0 40px; }
+  .split-head {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 544px);
+    align-items: center;
+    gap: clamp(1.5rem, 3vw, 2.75rem);
+    margin-bottom: 20px;
+  }
+  .split-head .sec-head h2 {
+    font-size: clamp(30px, 3vw, 42px);
+  }
+  .split-head .section-art {
+    width: 100%;
+    justify-self: end;
+  }
+  #community .tile { min-height: 210px; padding: 22px; }
+  #community .tile h3 { margin-top: 16px; }
+  #tools .tool { min-height: 248px; padding: 24px; }
+  #tools .tool p { margin-bottom: 16px; }
+}
+
 @media (max-width: 980px) {
   .why-grid { grid-template-columns: 1fr; }
   .t-tg, .t-x, .t-shorts { grid-column: span 12; }
@@ -829,7 +862,8 @@ footer.site .links { display: flex; gap: 18px; flex-wrap: wrap; }
   .sec, .buy { padding: 64px 0; }
   .sec-head { margin-bottom: 26px; }
   .sec-head p { font-size: 16px; }
-  .section-art { margin-bottom: 20px; border-radius: 18px; }
+  .split-head { gap: 16px; margin-bottom: 18px; }
+  .section-art { border-radius: 18px; }
   .tile { padding: 22px; min-height: 0; }
   .tile h3 { margin-top: 18px; }
   .creations { grid-auto-rows: 170px; }
