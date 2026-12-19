@@ -77,7 +77,12 @@ function isInternalPage(page) {
 }
 
 function isRedirectPage(page) {
-  return REDIRECT_INPUT_PATTERN.test(page.inputPath || "");
+  if (REDIRECT_INPUT_PATTERN.test(page.inputPath || "")) return true;
+  const input = page.inputPath || "";
+  const html = page.content || "";
+  const robots = getMeta("robots", html).toLowerCase();
+  const compactedRedirect = input.includes("/dapps/") || input.endsWith("tools-index.njk");
+  return compactedRedirect && /http-equiv=["']refresh["']/i.test(html) && robots.includes("noindex");
 }
 
 function auditPage(page) {

@@ -23,6 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileMenuButton.addEventListener('click', () => {
             const opening = mobileMenu.classList.contains('hidden');
             mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', opening ? 'true' : 'false');
+            mobileMenuButton.setAttribute('aria-label', opening ? 'Close menu' : 'Open menu');
             // When opening menu, always show the nav (even if scrolled)
             if (opening && navbar) {
                 navbar.style.transform = 'translateY(0)';

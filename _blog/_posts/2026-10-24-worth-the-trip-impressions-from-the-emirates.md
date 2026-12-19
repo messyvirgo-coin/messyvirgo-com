@@ -2,8 +2,8 @@
 title: "Worth the Trip: Impressions from the Emirates"
 seoTitle: "Messy Virgo in the Emirates: Trip Notes"
 date: 2026-10-24
-description: "A week in Dubai, Abu Dhabi and Ras Al Khaimah meeting the local AI and crypto scene. Strong feedback on Messy Virgo and Fund OS, and a clear signal that the product now needs its own foundation."
-tags: [messy-virgo, fund-os, ai-funds, community, uae]
+description: "A week in Dubai, Abu Dhabi and Ras Al Khaimah meeting the local AI and crypto scene, with strong feedback on Messy Virgo."
+tags: [messy-virgo, community, uae]
 layout: post.njk
 permalink: /blog/{{ page.date | dateFilter }}/{{ title | slugify }}/index.html
 ---

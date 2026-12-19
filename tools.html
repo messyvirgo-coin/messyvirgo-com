@@ -6,23 +6,23 @@ permalink: /tools.html
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tools | Messy Virgo ($MESSY)</title>
-    <meta name="title" content="Tools | Messy Virgo ($MESSY)">
-    <meta name="description" content="Open Wallet Roast, daily Messy Virgo reports, and the x402 Agent API. These tools are live today.">
+    <title>Tools | Messy Virgo Coin ($MESSY)</title>
+    <meta name="title" content="Tools | Messy Virgo Coin ($MESSY)">
+    <meta name="description" content="Messy Virgo tools: Wallet Roast, Token Checker, daily Market Mood, and the x402 Agent API for paid crypto checks.">
+    <meta name="keywords" content="Messy Virgo tools, Wallet Roast, Token Checker, Market Mood, x402, crypto tools">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.messyvirgo.com/tools.html">
-    <meta property="og:title" content="Tools | Messy Virgo ($MESSY)">
-    <meta property="og:description" content="Open Wallet Roast, daily Messy Virgo reports, and the x402 Agent API.">
-    <meta property="og:image" content="https://www.messyvirgo.com/images/landing/tools-section.jpg">
-    <meta property="og:site_name" content="Messy Virgo">
+    <meta property="og:title" content="Tools | Messy Virgo Coin ($MESSY)">
+    <meta property="og:description" content="Wallet Roast, Token Checker, Market Mood, and the x402 Agent API from Messy Virgo.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://www.messyvirgo.com/tools.html">
-    <meta name="twitter:title" content="Tools | Messy Virgo ($MESSY)">
-    <meta name="twitter:description" content="Open Wallet Roast, daily Messy Virgo reports, and the x402 Agent API.">
-    <meta name="twitter:image" content="https://www.messyvirgo.com/images/landing/tools-section.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/tools.html">
+    <meta property="twitter:title" content="Tools | Messy Virgo Coin ($MESSY)">
+    <meta property="twitter:description" content="Wallet Roast, Token Checker, Market Mood, and the x402 Agent API from Messy Virgo.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
 
     <link rel="canonical" href="https://www.messyvirgo.com/tools.html">
     {% include "partials/head-common.njk" %}
@@ -30,10 +30,14 @@ permalink: /tools.html
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "WebPage",
+        "@type": "CollectionPage",
         "name": "Messy Virgo Tools",
-        "description": "Open Wallet Roast, daily Messy Virgo reports, and the x402 Agent API.",
-        "url": "https://www.messyvirgo.com/tools.html"
+        "description": "Wallet Roast, Token Checker, Market Mood, and the x402 Agent API.",
+        "url": "https://www.messyvirgo.com/tools.html",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Messy Virgo"
+        }
     }
     </script>
 </head>
@@ -43,31 +47,106 @@ permalink: /tools.html
 
     {% include "partials/nav.njk" %}
 
-    <main class="max-w-content mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24">
-        <section class="mv-page-header mb-16 text-center">
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12">
+        <section class="mv-page-header text-center fade-in">
             <h1 class="mv-h1 mb-4">Messy Virgo Tools</h1>
-            <p class="mv-lead max-w-3xl mx-auto">Start with a laugh, stay for the data. These three tools are live today.</p>
+            <p class="mv-lead">Four live tools: a free wallet roast, a token security check, a daily market mood, and a paid API that agents can call. None of these tools is investment advice. Start with the free surfaces, then use the paid routes only when you need the current report. Older dApp URLs now land on this page.</p>
         </section>
 
-        <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <article class="glassmorphism rounded-lg p-6 border border-white/10">
-                <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Fun start</p>
-                <h2 class="text-xl font-bold text-white mb-3">Wallet Roast</h2>
-                <p class="text-sm text-gray-400 mb-6">Paste a wallet and let Messy tell you, lovingly, what your trades say about you.</p>
-                <a href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Roast your Wallet</a>
-            </article>
-            <article class="glassmorphism rounded-lg p-6 border border-white/10">
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 fade-in" aria-label="Tool shortcuts">
+            <a href="#wallet-roast" class="mv-card glassmorphism rounded-lg p-6 border border-white/10 hover:border-pink-400/30 transition">
+                <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Free</p>
+                <h2 class="mv-h3 mb-2">Wallet Roast</h2>
+                <p class="text-sm text-gray-300">Paste a wallet. Messy reads public trades and roasts the habits.</p>
+            </a>
+            <a href="#token-checker" class="mv-card glassmorphism rounded-lg p-6 border border-white/10 hover:border-pink-400/30 transition">
+                <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Check a token</p>
+                <h2 class="mv-h3 mb-2">Token Checker</h2>
+                <p class="text-sm text-gray-300">On-chain security score and verdict for one token.</p>
+            </a>
+            <a href="#market-mood" class="mv-card glassmorphism rounded-lg p-6 border border-white/10 hover:border-pink-400/30 transition">
                 <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Every day</p>
-                <h2 class="text-xl font-bold text-white mb-3">Daily Free Reports</h2>
-                <p class="text-sm text-gray-400 mb-6">Market mood, news and narratives, served fresh in the Messy Virgo app.</p>
-                <a href="https://app.messyvirgo.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open the App</a>
-            </article>
-            <article class="glassmorphism rounded-lg p-6 border border-white/10">
+                <h2 class="mv-h3 mb-2">Market Mood</h2>
+                <p class="text-sm text-gray-300">One gauge for money, news, and the mood after the day's headlines.</p>
+            </a>
+            <a href="#x402-api" class="mv-card glassmorphism rounded-lg p-6 border border-white/10 hover:border-pink-400/30 transition">
                 <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">For agents</p>
-                <h2 class="text-xl font-bold text-white mb-3">x402 Agent API</h2>
-                <p class="text-sm text-gray-400 mb-6">Paid crypto data and token checks that AI agents can call and pay for directly.</p>
-                <a href="https://api.messyvirgo.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View the API</a>
-            </article>
+                <h2 class="mv-h3 mb-2">x402 Agent API</h2>
+                <p class="text-sm text-gray-300">Pay-per-request crypto data and token checks over x402.</p>
+            </a>
+        </section>
+
+        <section id="wallet-roast" class="mv-section fade-in">
+            <div class="mv-card p-6 md:p-8">
+                <h2 class="mv-h2 mb-4">Wallet Roast</h2>
+                <p class="mv-body mb-4">Wallet Roast is the free starting point. Paste a public wallet address and Messy reads that wallet's trades on Base, Ethereum and Robinhood Chain from the last 180 days, plus public token prices. She then writes a roast of the trading habits. The tool is entertainment built on public data.</p>
+                <p class="mv-body mb-4">No wallet connection is required. Signing is optional and only adds a verified-owner badge. The site does not send transactions or ask for token approvals. A pasted address is shown only as the last six characters. If you do not have a wallet handy, a demo wallet is available on the roast site.</p>
+                <ul class="list-disc pl-5 space-y-2 text-gray-300 mb-6">
+                    <li>Reads public trades and public prices only.</li>
+                    <li>Does not place trades, request approvals, or hold funds.</li>
+                    <li>Roasts habits. It never tells you what to buy, sell, or hold.</li>
+                </ul>
+                <a href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Wallet Roast</a>
+            </div>
+        </section>
+
+        <section id="token-checker" class="mv-section fade-in">
+            <div class="mv-card p-6 md:p-8">
+                <h2 class="mv-h2 mb-4">Token Checker</h2>
+                <p class="mv-body mb-4">Token Checker scores one token from 0 to 100 for on-chain security. Higher means safer on the published rules. The check covers a simulated buy and sell, honeypot and sell-tax signals, owner, mint, pause and blacklist powers, upgrade path, holder concentration, and liquidity-lock context.</p>
+                <p class="mv-body mb-4">Full on-chain security checks with a verdict run on Base, Ethereum and Robinhood Chain. Other chains are refused before payment on the paid route. The public app shows the previous UTC day's report for free. Today's check is available through the x402 API at $0.10 per request.</p>
+                <p class="mv-body mb-4">The final score is a weighted sum of three pillars: Protocol Security at 60%, Holder Power Structure at 25%, and Liquidity Resilience at 15%. Verdict bands are strong signal at 80 or higher, watch from 50 up to but not including 80, and red flag below 50. A proven sell block, a sell tax of 50% or more, or unlocked liquidity on an immature token forces a red flag. Read the label together with confidence and flags. A score is a reading of the token. It is not a recommendation.</p>
+                <p class="mv-body mb-6">Messy Virgo and its team may hold tokens that these products rate. Missing lock data lowers confidence instead of inventing a clean result. The scoring page explains the rules in public.</p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="https://app.messyvirgo.com/due-diligence/security" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Token Checker</a>
+                    <a href="https://app.messyvirgo.com/how-the-score-is-built" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">How the score is built</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="market-mood" class="mv-section fade-in">
+            <div class="mv-card p-6 md:p-8">
+                <h2 class="mv-h2 mb-4">Market Mood</h2>
+                <p class="mv-body mb-4">Market Mood is the daily read. One gauge combines a money score, a news score, and the mood after the day's headlines. The public card on X shows the gauge before and after the news, what drags it down, and what still helps. The Messy Virgo app shows the previous UTC day's Market Mood report for free.</p>
+                <p class="mv-body mb-4">The paid macro route behind that family of reports returns a 0 to 100 macro score and a risk regime from liquidity, rates, dollar, flows, and related indicators, then adjusts for the day's news. It also lists scheduled US macro events for the next 14 days. The free sample is one snapshot behind the live paid report.</p>
+                <p class="mv-body mb-6">Use Market Mood as context for the day. It does not tell you what to trade. Daily Shorts and the Market Mood card are the public community layer around the same read.</p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="https://app.messyvirgo.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Market Mood</a>
+                    <a href="https://x.com/MessyVirgoCoin" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Daily card on X</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="x402-api" class="mv-section fade-in">
+            <div class="mv-card p-6 md:p-8">
+                <h2 class="mv-h2 mb-4">x402 Agent API</h2>
+                <p class="mv-body mb-4">The x402 Agent API is the machine-payable surface. Agents call a route, receive a 402 payment challenge, pay in USDC on Base, and get the report. Payment is x402 v2 and gasless for the buyer. A bare URL with no query and no payment answers the challenge. A request that carries a query or a payment and fails validation answers 422 before any challenge and is never settled.</p>
+                <p class="mv-body mb-4">Paid products include macro context, curated news, narrative momentum, token due diligence in scorecard, compact, and report tiers, and the Token Checker. Prices currently run from $0.01 to $0.50 per request, depending on the route. Due diligence covers 21 chains, 16 of them EVM. Token Checker stays limited to Base, Ethereum and Robinhood Chain.</p>
+                <p class="mv-body mb-4">Every paid route has a free sample so a buyer can inspect the answer shape first. The product index lists prices, schemas, examples, and the payment flow. OpenAPI documents the 402 challenge and the 202 wait ticket on paid routes. A claim-check purchase holds up to 45 seconds and answers 200 with the result, or 202 with a free wait URL if the run is slower.</p>
+                <ul class="list-disc pl-5 space-y-2 text-gray-300 mb-6">
+                    <li>Product index: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/paid-products" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/api/v1/public/paid-products</a></li>
+                    <li>Discovery: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/.well-known/x402" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/.well-known/x402</a></li>
+                    <li>Agent guide: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/llms.txt" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/llms.txt</a></li>
+                    <li>Free macro sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/reports/macro/latest" target="_blank" rel="noopener noreferrer">previous day's macro report</a></li>
+                </ul>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="https://api.messyvirgo.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open the API</a>
+                    <a href="https://api.messyvirgo.com/docs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">API docs</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in">
+            <div class="mv-card p-6 md:p-8">
+                <h2 class="mv-h2 mb-4">How to choose a tool</h2>
+                <p class="mv-body mb-4">Start with Wallet Roast if you want a fast community read of a public wallet. Use Token Checker when you need an on-chain security verdict for one contract. Use Market Mood when you want the day's market context. Use the x402 API when an agent needs the same reports as structured data and can pay per request.</p>
+                <p class="mv-body mb-4">Older research pages for technical analysis, macro, social, security, performance, and Market Vibe Daily now redirect here. Those earlier write-ups described lens pages that are no longer the public entry point. The live tools above are the current products.</p>
+                <p class="mv-body mb-4">Wallet Roast is free and needs no account. Token Checker and Market Mood have a free previous-day view in the app, and a paid live view for agents. The API is the path for software that wants JSON instead of a page.</p>
+                <p class="mv-body mb-4">A typical human path is simple. Open Wallet Roast for a public wallet read. Open Token Checker, paste a contract, pick Base, Ethereum, or Robinhood Chain, and read the score, verdict, confidence, and flags. Open Market Mood for the day's gauge. If you are building an agent, start from the product index, fetch a free sample, then pay the x402 challenge only after the schema matches what you need.</p>
+                <p class="mv-body mb-4">Due diligence reports go wider than Token Checker. They cover performance and security across more chains, with scorecard, compact, and full report tiers. Token Checker stays the focused on-chain security check. Market Mood sits next to macros, news, and narrative momentum in the same paid family, with free samples one snapshot behind.</p>
+                <p class="mv-body mb-4">If a free sample and a paid report disagree, trust the timestamp and the chain, then run the check again. Cached paid answers say so in the response. A missing lock read lowers confidence. It does not invent a clean result.</p>
+                <p class="mv-body">All four tools can be wrong, delayed, or incomplete. Data is best effort. Nothing on this page is financial, legal, or tax advice. You make your own decisions and you carry the risk.</p>
+            </div>
         </section>
     </main>
 

@@ -7,37 +7,33 @@ permalink: /blog/index.html
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | Messy Virgo Coin ($MESSY) - AI Agent Token on Base</title>
-    <meta name="title" content="Blog | Messy Virgo Coin ($MESSY) - AI Agent Token on Base">
-    <meta name="description" content="Long-form articles from Messy Virgo on AI agents, the $MESSY community, and how the project is built.">
-    <meta name="keywords" content="MESSY blog, AI agents, DeFi, autonomous trading, crypto insights">
+    <title>Blog | Messy Virgo Coin ($MESSY)</title>
+    <meta name="title" content="Blog | Messy Virgo Coin ($MESSY)">
+    <meta name="description" content="Long-form articles from Messy Virgo on the community, operations, and how the project is built.">
+    <meta name="keywords" content="MESSY blog, community, operations, Messy Virgo">
     <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph / Facebook -->
+
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.messyvirgo.com/blog/">
     <meta property="og:title" content="Messy Virgo Coin ($MESSY) Blog">
-    <meta property="og:description" content="Long-form articles from Messy Virgo on AI agents, the $MESSY community, and how the project is built.">
+    <meta property="og:description" content="Long-form articles from Messy Virgo on the community, operations, and how the project is built.">
     <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
-    
-    <!-- Twitter -->
+
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://www.messyvirgo.com/blog/">
     <meta property="twitter:title" content="Messy Virgo Coin ($MESSY) Blog">
-    <meta property="twitter:description" content="Long-form articles from Messy Virgo on AI agents, the $MESSY community, and how the project is built.">
+    <meta property="twitter:description" content="Long-form articles from Messy Virgo on the community, operations, and how the project is built.">
     <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
-    
-    <!-- Canonical URL -->
+
     <link rel="canonical" href="https://www.messyvirgo.com/blog/">
     {% include "partials/head-common.njk" %}
-    
-    <!-- Structured Data -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Blog",
         "name": "Messy Virgo Coin ($MESSY) Blog",
-        "description": "Long-form articles from Messy Virgo on AI agents, the $MESSY community, and how the project is built",
+        "description": "Long-form articles from Messy Virgo on the community, operations, and how the project is built",
         "url": "https://www.messyvirgo.com/blog/",
         "publisher": {
             "@type": "Organization",
@@ -50,34 +46,40 @@ permalink: /blog/index.html
     <div id="scroll-progress"></div>
     <div class="aurora-bg"></div>
 
-    <!-- Navigation -->
     {% include "partials/nav.njk" %}
 
     <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 flex-1">
-        
-        <!-- Header Section -->
-        <section class="mv-page-header mb-12">
+        <section class="mv-page-header mb-10">
             <h1 class="text-gradient mb-4">The MESSY Blog</h1>
-            <p class="max-w-3xl mx-auto">Long-form articles on AI agents, the $MESSY community, and how the project is built.</p>
+            <p class="max-w-3xl mx-auto">Articles on the community, monthly operations, and how Messy Virgo is built. Monthly shipping notes live on the <a href="/buildlog.html" class="text-pink-400 hover:underline">Build Log</a>. Older fund and research notes stay linked in the archive so existing URLs keep working.</p>
         </section>
 
-        <!-- Proof track (Build log, not mixed into the article grid) -->
-        <section class="mb-14" aria-label="Proof track">
-            <div class="grid grid-cols-1 max-w-xl gap-8">
-                <a href="/buildlog.html" class="mv-card glassmorphism rounded-lg p-6 text-left border border-white/10 hover:border-pink-400/30 hover:shadow-lg hover:shadow-pink-500/20 transition flex flex-col group">
-                    <p class="text-xs uppercase tracking-wide text-pink-400 font-semibold mb-2">Build log</p>
-                    <p class="text-sm text-gray-400 flex-1">Monthly notes on what we shipped in product and operations.</p>
-                    <span class="mt-4 text-sm font-semibold text-pink-400 group-hover:text-pink-300 transition">Open →</span>
-                </a>
-            </div>
-        </section>
+        {% set archiveNeedles = [
+            "screening-part-1",
+            "screening-part-2",
+            "decision-pipeline-part-1",
+            "decision-pipeline-part-2",
+            "custody-broke",
+            "we-hardened-the-machine",
+            "we-picked-the-right-tokens",
+            "building-while-they-were-breaking",
+            "state-of-the-stack",
+            "an-ai-end-state",
+            "platform-architecture"
+        ] %}
 
-        <!-- Blog Posts Grid -->
-        <section class="blog-posts-grid">
+        <section class="blog-posts-grid mb-12">
             <h2 class="mv-eyebrow mb-8">Articles</h2>
             {% if collections.blog.length > 0 %}
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {% for post in collections.blog %}
+                        {% set archived = false %}
+                        {% for needle in archiveNeedles %}
+                            {% if needle in post.url %}
+                                {% set archived = true %}
+                            {% endif %}
+                        {% endfor %}
+                        {% if not archived %}
                         <article class="mv-card glassmorphism rounded-lg p-6 hover:shadow-lg hover:shadow-pink-500/20 fade-in group">
                             <div class="mb-4">
                                 <time datetime="{{ post.date | htmlDateString }}" class="text-gray-400 text-sm">{{ post.date | readableDate }}</time>
@@ -85,67 +87,72 @@ permalink: /blog/index.html
                             <h2 class="text-2xl md:text-xl font-bold font-sans tracking-tight text-gradient mb-3 group-hover:text-pink-400 transition line-clamp-2">
                                 {{ post.data.title }}
                             </h2>
-                            <p class="text-gray-300 mb-4 line-clamp-3">
-                                {{ post.data.description or post.content | excerpt }}
+                            <p class="text-gray-300 mb-4 line-clamp-2">
+                                {{ (post.data.description or post.content | excerpt) | truncate(72, true, "...") }}
                             </p>
                             <a href="{{ post.url }}" class="read-more-btn">
                                 Read More <span class="ml-2">→</span>
                             </a>
                         </article>
+                        {% endif %}
                     {% endfor %}
                 </div>
             {% else %}
                 <div class="mv-card glassmorphism rounded-lg p-12 text-center">
                     <h2 class="text-2xl font-sans tracking-tight text-gradient mb-4">No posts yet</h2>
-                    <p class="text-gray-300">Check back soon for the latest insights on MESSY and AI agents!</p>
+                    <p class="text-gray-300">Check back soon for the latest articles.</p>
                 </div>
             {% endif %}
         </section>
+
+        <details class="mv-archive">
+            <summary>Archive: earlier fund and research notes</summary>
+            <ul class="space-y-3 mt-4">
+                {% for post in collections.blog %}
+                    {% set archived = false %}
+                    {% for needle in archiveNeedles %}
+                        {% if needle in post.url %}
+                            {% set archived = true %}
+                        {% endif %}
+                    {% endfor %}
+                    {% if archived %}
+                    <li>
+                        <a href="{{ post.url }}" class="text-pink-400 hover:underline">{{ post.data.title }}</a>
+                        <span class="text-gray-500 text-sm"> · {{ post.date | readableDate }}</span>
+                    </li>
+                    {% endif %}
+                {% endfor %}
+            </ul>
+        </details>
     </main>
 
-    <!-- Footer -->
     {% set footerClass = 'mt-24' %}
     {% include "partials/footer.njk" %}
 
-    <!-- External Scripts -->
     <script src="/js/main.js" defer></script>
     <script>
-        // Make entire article card clickable
         document.addEventListener('DOMContentLoaded', function() {
-            const articleCards = document.querySelectorAll('article.mv-card');
-            
-            articleCards.forEach(card => {
-                // Find the read-more link within the card
+            document.querySelectorAll('article.mv-card').forEach(card => {
                 const readMoreLink = card.querySelector('.read-more-btn');
-                
-                if (readMoreLink) {
-                    const href = readMoreLink.href;
-                    
-                    // Make the entire card clickable
-                    card.style.cursor = 'pointer';
-                    card.addEventListener('click', function(e) {
-                        // Don't navigate if clicking the read-more button itself
-                        if (e.target === readMoreLink || readMoreLink.contains(e.target)) {
-                            return;
-                        }
+                if (!readMoreLink) return;
+                const href = readMoreLink.href;
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', function(e) {
+                    if (e.target === readMoreLink || readMoreLink.contains(e.target)) return;
+                    window.location.href = href;
+                });
+                card.setAttribute('role', 'button');
+                card.setAttribute('tabindex', '0');
+                card.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
                         window.location.href = href;
-                    });
-                    
-                    // Add keyboard support for accessibility
-                    card.setAttribute('role', 'button');
-                    card.setAttribute('tabindex', '0');
-                    card.addEventListener('keydown', function(e) {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            window.location.href = href;
-                        }
-                    });
-                }
+                    }
+                });
             });
         });
     </script>
     <style>
-        /* Read More button style - matching founders page */
         .read-more-btn {
             display: inline-flex;
             align-items: center;
@@ -162,9 +169,7 @@ permalink: /blog/index.html
             text-decoration: none;
             transition: all 0.3s ease;
         }
-        .read-more-btn::after {
-            display: none !important;
-        }
+        .read-more-btn::after { display: none !important; }
         .read-more-btn:hover {
             background: rgba(255, 105, 180, 0.2);
             border-color: #ff69b4;
@@ -175,5 +180,3 @@ permalink: /blog/index.html
     </style>
 </body>
 </html>
-
-<!-- Cache bust 1764499042 -->
