@@ -10,7 +10,7 @@ permalink: /blog/{{ page.date | dateFilter }}/{{ title | slugify }}/index.html
 
 In a recent piece, VentureBeat unpacked how a "weekend vibe" code hack by Andrej Karpathy quietly sketches a missing layer for AI systems: an architecture, not just a model, for how intelligent agents should actually work in the wild – orchestrating tools, evaluating their own outputs, and iterating in tight loops of reasoning and action ([article link](https://venturebeat.com/ai/a-weekend-vibe-code-hack-by-andrej-karpathy-quietly-sketches-the-missing)).
 
-At Messy Virgo, we've been independently converging on a very similar idea – but applied to on-chain due diligence and, eventually, autonomous trading. Our litepaper describes this journey as an evolution from culture and narrative to a complete AI-native due diligence engine and, ultimately, an autonomous trader on Base and Ethereum ([Messy Virgo litepaper](https://www.messyvirgo.com/litepaper)).
+At Messy Virgo, we've been independently converging on a very similar idea – but applied to on-chain due diligence and, eventually, autonomous trading. Our litepaper describes this journey as an evolution from culture and narrative to a complete AI-native due diligence engine and, ultimately, an autonomous trader on Base and Ethereum (Messy Virgo litepaper).
 
 This article sketches, in broad strokes, how our lens architecture takes inspiration from these emerging agentic patterns while remaining grounded in enterprise-grade, secure, and modular design. It's intentionally high-level: we are still in active R&D, and details will continue to evolve.
 

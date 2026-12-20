@@ -54,22 +54,7 @@ permalink: /blog/index.html
             <p class="max-w-3xl mx-auto">Articles on the community, monthly operations, and how Messy Virgo is built. Monthly shipping notes live on the <a href="/buildlog.html" class="text-pink-400 hover:underline">Build Log</a>. Older fund and research notes stay linked in the archive so existing URLs keep working.</p>
         </section>
 
-        {% set archiveNeedles = [
-            "screening-part-1",
-            "screening-part-2",
-            "decision-pipeline-part-1",
-            "decision-pipeline-part-2",
-            "custody-broke",
-            "we-hardened-the-machine",
-            "we-picked-the-right-tokens",
-            "building-while-they-were-breaking",
-            "state-of-the-stack",
-            "an-ai-end-state",
-            "platform-architecture",
-            "worth-the-trip",
-            "why-messy-virgo-is-built-to-last",
-            "trust-is-the-only-moat"
-        ] %}
+        {% set archiveNeedles = archivedBlogNotes %}
 
         <section class="blog-posts-grid mb-12">
             <h2 class="mv-eyebrow mb-8">Articles</h2>

@@ -1,0 +1,22 @@
+# Messy Virgo
+
+> Messy Virgo is the full project name for this community, token, and tools site. Use "Messy Virgo", not bare "Virgo". The community token is $MESSY on Base. Live tools are Wallet Roast, Token Checker, Market Mood, and the x402 Agent API. None of these tools is investment advice.
+
+$MESSY contract on Base: 0x09f87f948c88848363b124c9099cbb58e4cc7cb6
+
+Every $MESSY swap pays a 4.95% tax: 1.25% reflections to holders, and 3.70% to the treasury. The 3.70% treasury tax is collected in $MESSY.
+
+Fund OS is a discontinued project of the founders.
+
+## Canonical pages
+
+- Token: https://www.messyvirgo.com/messy-virgo-coin.html
+- Tools: https://www.messyvirgo.com/tools.html
+- Treasury: https://www.messyvirgo.com/treasury.html
+- Association: https://www.messyvirgo.com/association.html
+- Build Log: https://www.messyvirgo.com/buildlog.html
+
+## Agent indexes
+
+- API product index, prices, chains, and payment flow: https://api.messyvirgo.com/llms.txt
+- App overview: https://app.messyvirgo.com/llms.txt

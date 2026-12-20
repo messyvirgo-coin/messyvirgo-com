@@ -93,6 +93,18 @@
             </header>
             {% endif %}
 
+            {% set archivedNote = false %}
+            {% for needle in archivedBlogNotes %}
+                {% if needle in page.url %}
+                    {% set archivedNote = true %}
+                {% endif %}
+            {% endfor %}
+            {% if archivedNote %}
+            <aside class="mb-8 rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm leading-relaxed text-gray-300" role="note">
+                This note is kept for historical reference only. Fund OS is a discontinued project of the founders.
+            </aside>
+            {% endif %}
+
             <div class="prose prose-invert max-w-none {% if not isFundUpdatePage %}mb-16{% endif %} text-gray-300 leading-relaxed fu-prose">
                 {{ content | safe }}
             </div>
