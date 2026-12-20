@@ -67,7 +67,7 @@ May was about making the engine visible.
 
 ### Public fund surfaces
 
-We established the weekly **[Fund Update](/fund-update/)** rhythm on the website — frozen snapshots of macro regime, narrative momentum, screening aggregates, and (later) council notes. Guru Lotus read-only fund views landed. The homepage reframed around a simple sequence: **research engine → pre-live funds → allocation logic → future AI-managed funds**.
+We established the weekly **Fund Update** rhythm on the website — frozen snapshots of macro regime, narrative momentum, screening aggregates, and (later) council notes. Guru Lotus read-only fund views landed. The homepage reframed around a simple sequence: **research engine → pre-live funds → allocation logic → future AI-managed funds**.
 
 ### AI evals, not AI demos
 
@@ -100,7 +100,7 @@ The bridge is the part most AI trading stacks skip. We did not.
 
 ### Workflow-traded micro test funds
 
-By the [June 27 fund update](/updates/2026/06/messy-fund-update-week-of-2026-06-27/), Guru workflow-traded micro test funds (`mvf-base01`, `mvf-base02`) were surfacing in public:
+By the June 27 fund update, Guru workflow-traded micro test funds (`mvf-base01`, `mvf-base02`) were surfacing in public:
 
 - **Council session counts** and rotation outcomes
 - **Full council minutes** on fund pages
@@ -147,7 +147,7 @@ If you want the primary sources:
 | Surface | Link |
 | :------ | :--- |
 | **Weekly build log** | [/buildlog.html](/buildlog.html) |
-| **Latest fund update** | [/fund-update/](/fund-update/) |
+| **Latest fund update** | /fund-update/ |
 | **Screening series** | [Part 1](/blog/2026/04/messy-virgo-screening-part-1-how-we-prepare-the-market-before-a-fund-screens/) · [Part 2](/blog/2026/04/messy-virgo-screening-part-2-daily-runs-aggregates-and-configurable-playbooks/) |
 | **Decision pipeline** | [Part 1](/blog/2026/06/messy-virgo-decision-pipeline-part-1-the-ai-investment-council/) · [Part 2](/blog/2026/06/messy-virgo-decision-pipeline-part-2-the-decision-to-execution-bridge/) |
 | **AI eval discipline** | [Benchmarking agents before production](/blog/2026/05/how-we-benchmark-ai-agents-before-production/) |
@@ -161,4 +161,4 @@ Q2 closed with CLI-native council runs, Guru full-exit execution, paper-provider
 
 The market will keep breaking things. We will keep shipping the verification layer.
 
-If you are an allocator, a builder, or a holder who wants to see the work — not the pitch — the proof stack is public. Start with the [build log](/buildlog.html) and the [latest fund update](/fund-update/). That is the quarter, in the open.
+If you are an allocator, a builder, or a holder who wants to see the work — not the pitch — the proof stack is public. Start with the [build log](/buildlog.html) and the latest fund update. That is the quarter, in the open.

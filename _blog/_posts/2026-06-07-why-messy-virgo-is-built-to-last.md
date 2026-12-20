@@ -21,7 +21,7 @@ The AI crypto space in 2026 has amplified this problem. KuCoin analysts have ide
 
 The single most distinctive structural feature of Messy Virgo is its insistence on publicly reviewed human testing before deploying autonomous capital.
 
-The roadmap is explicit and sequenced: Research Engine, Pre-live Testing Funds, Allocation Logic hardening, and AI-managed Funds. At step two, where most projects would declare victory and market a "live AI fund," Messy pauses. Every fund position is human-reviewed, every rejection is logged, and each decision is tracked publicly through [fund updates](/updates/2026/06/messy-fund-update-week-of-2026-06-06/), [build logs](/buildlog.html), and the blog. The AI Fund Agent is explicitly labeled as *in development and not released*.
+The roadmap is explicit and sequenced: Research Engine, Pre-live Testing Funds, Allocation Logic hardening, and AI-managed Funds. At step two, where most projects would declare victory and market a "live AI fund," Messy pauses. Every fund position is human-reviewed, every rejection is logged, and each decision is tracked publicly through fund updates, [build logs](/buildlog.html), and the blog. The AI Fund Agent is explicitly labeled as *in development and not released*.
 
 This is not timidity. It is the same logic Andrej Karpathy articulated at Sequoia's Ascent 2026 summit: AI can be trusted to operate autonomously only in domains where verification is tractable. Messy Virgo's pre-live testing phase is, structurally, the construction of that verification layer. Every win, loss, and rejection during human-reviewed testing actively trains the logic that will eventually govern autonomous execution.
 
