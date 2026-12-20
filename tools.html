@@ -40,6 +40,25 @@ permalink: /tools.html
         }
     }
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "url": "https://www.messyvirgo.com/tools.html",
+        "mainEntity": [
+        {%- for item in toolsFaq %}
+            {
+                "@type": "Question",
+                "name": {{ item.question | dump | safe }},
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": {{ item.answer | dump | safe }}
+                }
+            }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+        ]
+    }
+    </script>
 </head>
 <body>
     <div id="scroll-progress"></div>
@@ -146,6 +165,20 @@ permalink: /tools.html
                 <p class="mv-body mb-4">Due diligence reports go wider than Token Checker. They cover performance and security across more chains, with scorecard, compact, and full report tiers. Token Checker stays the focused on-chain security check. Market Mood sits next to macros, news, and narrative momentum in the same paid family, with free samples one snapshot behind.</p>
                 <p class="mv-body mb-4">If a free sample and a paid report disagree, trust the timestamp and the chain, then run the check again. Cached paid answers say so in the response. A missing lock read lowers confidence. It does not invent a clean result.</p>
                 <p class="mv-body">All four tools can be wrong, delayed, or incomplete. Data is best effort. Nothing on this page is financial, legal, or tax advice. You make your own decisions and you carry the risk.</p>
+            </div>
+        </section>
+
+        <section id="faq" class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">Buyer FAQ</h2>
+                <div class="space-y-6">
+                    {% for item in toolsFaq %}
+                    <div>
+                        <h3 class="mv-h3 mb-2">{{ item.question }}</h3>
+                        <p class="mv-body">{{ item.answer }}</p>
+                    </div>
+                    {% endfor %}
+                </div>
             </div>
         </section>
     </main>
