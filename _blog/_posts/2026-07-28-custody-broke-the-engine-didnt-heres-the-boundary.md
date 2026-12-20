@@ -41,7 +41,7 @@ The exploit Defimon describes was a Guru vault deposit/approval-path failure. It
 | Surface | What happened |
 | :------ | :------------ |
 | **A. Three Messy-managed Guru funds** | Drained in the exploit. |
-| **B. Base micro workflow funds** | The app’s Guru Lotus proving suite ([mvf-base01](https://app.messyvirgo.com/funds/mvf-base01) and siblings) is a different surface: small NAV, screening → council → execution stress tests. Do not conflate that suite with the managed-fund drain, and do not pretend Guru risk is “solved” because some Base books still show balances. |
+| **B. Base micro workflow funds** | The app’s Guru Lotus proving suite (mvf-base01 and siblings) is a different surface: small NAV, screening → council → execution stress tests. Do not conflate that suite with the managed-fund drain, and do not pretend Guru risk is “solved” because some Base books still show balances. |
 | **C. Other Guru funds holding $MESSY** | Precautionary withdrawals by other Guru funds / LPs (not Messy silently dumping the token) forced fund-level asset sales where $MESSY was inventory. That created indirect sell pressure. |
 | **D. $MESSY token** | Not hacked. Not compromised. No token exploit. Impact came from the redemption/sales cascade and fear, not a contract drain on $MESSY. |
 
@@ -69,7 +69,7 @@ Messy’s product is not “Guru.” Messy’s product is the **Fund Engine**: t
 
 By design, that engine is provider-agnostic at the custody/execution edge. Council logic, posture, planner/solver, approval gates, and reconciliation sit above a provider adapter. Guru Lotus is one live adapter we proved against. Useful and real, and over-coupled to the Messy brand in distribution.
 
-You could already see seams in public work: Guru Lotus as integration/sync, workflow-traded micros in [Fund Updates](/fund-update/), a [decision-to-execution bridge](/blog/2026/06/messy-virgo-decision-pipeline-part-2-the-decision-to-execution-bridge/), [paper-provider parity](/buildlog.html), and provider capability registry work. Those are directionally correct. They are not the same as diversified live custody.
+You could already see seams in public work: Guru Lotus as integration/sync, workflow-traded micros in Fund Updates, a [decision-to-execution bridge](/blog/2026/06/messy-virgo-decision-pipeline-part-2-the-decision-to-execution-bridge/), [paper-provider parity](/buildlog.html), and provider capability registry work. Those are directionally correct. They are not the same as diversified live custody.
 
 **What the exploit broke:** Guru vault custody / deposit-path trust assumptions.  
 **What it did not break:** the difference between “council quality” and “vault safety.”  
