@@ -101,7 +101,11 @@
             {% endfor %}
             {% if archivedNote %}
             <aside class="mb-8 rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm leading-relaxed text-gray-300" role="note">
+            {% if "welcome-to-the-messy-virgo-coin-messy-blog" in page.url or "if-ai-can-build-anything-why-isnt-everyone-rich" in page.url %}
+                Archive note: Fund OS is a discontinued project of the founders. This post is kept for historical reference only. Today, Messy Virgo is a community token on Base with live tools: Wallet Roast, Token Checker, Market Mood and an API for AI agents. See <a href="/tools.html">Messy Virgo Tools</a>.
+            {% else %}
                 This note is kept for historical reference only. Fund OS is a discontinued project of the founders.
+            {% endif %}
             </aside>
             {% endif %}
 

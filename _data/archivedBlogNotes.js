@@ -17,4 +17,6 @@ module.exports = [
   "worth-the-trip",
   "why-messy-virgo-is-built-to-last",
   "trust-is-the-only-moat",
+  "welcome-to-the-messy-virgo-coin-messy-blog",
+  "if-ai-can-build-anything-why-isnt-everyone-rich",
 ];

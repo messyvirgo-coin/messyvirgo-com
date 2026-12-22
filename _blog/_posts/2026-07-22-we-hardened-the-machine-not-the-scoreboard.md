@@ -30,7 +30,7 @@ We battle-proofed the path from **screening → council → plan → sign → re
 
 ## By the numbers
 
-Evidence from platform git and live council sessions on mvf-base01 ([Guru](https://guru.fund/base/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)) and mvf-base02 ([Guru](https://guru.fund/base/0x31a7dA335a308F4D147006d9CD805172130d164c)) (roughly June 22 – July 22, 2026):
+Evidence from platform git and live council sessions on mvf-base01 ([BaseScan](https://basescan.org/address/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)) and mvf-base02 ([BaseScan](https://basescan.org/address/0x31a7dA335a308F4D147006d9CD805172130d164c)) (roughly June 22 – July 22, 2026):
 
 | Receipt | Count |
 | :------ | :---- |
@@ -73,8 +73,8 @@ Fund pages now expose a readable **Council** surface: meetings as documents — 
 
 Inspect the proof yourself:
 
-- mvf-base01 Council · [Guru vault](https://guru.fund/base/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)
-- mvf-base02 Council · [Guru vault](https://guru.fund/base/0x31a7dA335a308F4D147006d9CD805172130d164c)
+- mvf-base01 Council · [BaseScan](https://basescan.org/address/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)
+- mvf-base02 Council · [BaseScan](https://basescan.org/address/0x31a7dA335a308F4D147006d9CD805172130d164c)
 
 These are micro funds. The point is not the NAV. The point is that the decision trail is public.
 
@@ -98,4 +98,4 @@ The scoreboard can wait.
 
 The machine cannot.
 
-→ [Build Log](/buildlog.html) · mvf-base01 ([Guru](https://guru.fund/base/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)) · mvf-base02 ([Guru](https://guru.fund/base/0x31a7dA335a308F4D147006d9CD805172130d164c))
+→ [Build Log](/buildlog.html) · mvf-base01 ([BaseScan](https://basescan.org/address/0xCD7d038cD2965dA38fdBeF2BD592E206420F871f)) · mvf-base02 ([BaseScan](https://basescan.org/address/0x31a7dA335a308F4D147006d9CD805172130d164c))

@@ -77,7 +77,7 @@ Many projects demo outputs. We documented how a model survives the **workflow ar
 
 ### Transparency as product
 
-The monthly **[Every Month, We Buy More Of The Same Token You Hold](/blog/2026/06/every-month-we-buy-more-of-the-same-token-you-hold-may/)** series continued — May costs settled without DAO token dumps, with co-founders ending the month with **more MESSY exposure**, not less.
+The monthly **[May Operations: We Fronted the Bills. We Settled in $MESSY.](/blog/2026/06/every-month-we-buy-more-of-the-same-token-you-hold-may/)** series continued — May costs settled without DAO token dumps, with co-founders ending the month with **more MESSY exposure**, not less.
 
 We also shipped trust and governance copy updates, [May raffle rules](/blog/2026/05/messy-virgo-may-raffle-rules-terms/), and the long-horizon essay [An AI End-State: What Messy Virgo Becomes](/blog/2026/05/an-ai-end-state-what-messy-virgo-becomes/).
 

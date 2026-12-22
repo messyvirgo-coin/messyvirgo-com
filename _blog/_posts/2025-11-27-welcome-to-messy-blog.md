@@ -2,7 +2,7 @@
 title: "Welcome to the Messy Virgo Coin ($MESSY) Blog"
 seoTitle: "Welcome to the Messy Virgo Coin Blog"
 date: 2025-11-27
-description: "Introducing The MESSY Blog - your hub for insights on AI agents, autonomous fund management, and the future of DeFi."
+description: "Introducing The MESSY Blog: your hub for updates on Messy Virgo, the community token on Base, and its live tools."
 tags: [announcements, ai-agents, blog]
 layout: post.njk
 permalink: /blog/{{ page.date | dateFilter }}/{{ title | slugify }}/index.html
