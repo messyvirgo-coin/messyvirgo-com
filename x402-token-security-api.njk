@@ -1,0 +1,302 @@
+---
+permalink: /x402-token-security-api/index.html
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>x402 Token Security API: Token Checker | Messy Virgo</title>
+    <meta name="title" content="x402 Token Security API: Token Checker | Messy Virgo">
+    <meta name="description" content="Token Checker over x402: GET /api/v1/paid/token-security/compact returns an on-chain security score and verdict for $0.10 USDC on Base, Ethereum and Robinhood Chain. No API key.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.messyvirgo.com/x402-token-security-api/">
+    <meta property="og:title" content="x402 Token Security API: Token Checker | Messy Virgo">
+    <meta property="og:description" content="Token Checker over x402: GET /api/v1/paid/token-security/compact returns an on-chain security score and verdict for $0.10 USDC on Base, Ethereum and Robinhood Chain. No API key.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/x402-token-security-api/">
+    <meta property="twitter:title" content="x402 Token Security API: Token Checker | Messy Virgo">
+    <meta property="twitter:description" content="Token Checker over x402: GET /api/v1/paid/token-security/compact returns an on-chain security score and verdict for $0.10 USDC on Base, Ethereum and Robinhood Chain. No API key.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <link rel="canonical" href="https://www.messyvirgo.com/x402-token-security-api/">
+    {% include "partials/head-common.njk" %}
+    <link rel="stylesheet" href="/css/x402-api.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://www.messyvirgo.com/x402-token-security-api/#api",
+    "name": "Messy Virgo Token Checker (x402 Token Security API)",
+    "url": "https://www.messyvirgo.com/x402-token-security-api/",
+    "description": "Pay-per-call on-chain token security check for AI agents over x402 v2: simulated buy and sell, honeypot and sell-tax signals, owner powers, holders and liquidity locks, returned as KPIs, 0 to 100 scores, a verdict and a short summary. $0.10 USDC per call on Base, Ethereum and Robinhood Chain.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any (HTTP API)",
+    "isAccessibleForFree": false,
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    },
+    "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://api.messyvirgo.com/llms.txt"
+    },
+    "offers": {
+        "@type": "Offer",
+        "name": "Token Checker (token-security/compact)",
+        "url": "https://api.messyvirgo.com/api/v1/paid/token-security/compact",
+        "price": "0.10",
+        "priceCurrency": "USD",
+        "description": "0.10 USD per request, paid in USDC on Base via x402.",
+        "availability": "https://schema.org/InStock"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": "https://www.messyvirgo.com/x402-token-security-api/",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How can an AI agent check if a Base token is a honeypot without an API key?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An AI agent calls GET https://api.messyvirgo.com/api/v1/paid/token-security/compact with chain and contract_address. Without payment the API answers HTTP 402 with the payment instructions. The agent pays $0.10 in USDC on Base over x402 v2 and receives the security KPIs, scores, verdict and summary. No API key or signup is needed."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Which chains does the x402 Token Checker support?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Token Checker supports Base, Ethereum and Robinhood Chain. The chain parameter accepts base, eth or robinhood. Other chains are refused before payment."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How much does the Token Checker cost?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Token Checker costs $0.10 USDC per call, paid on Base over x402 v2."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the Token Checker return?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It returns KPIs, 0 to 100 scores, a verdict (strong signal, watch or red flag) with a confidence level and flags, and a short written summary of the on-chain security findings."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a free way to see the answer format first?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The free sample at https://api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact shows a full Token Checker answer from the daily showcase run. The public app also shows the previous UTC day report for free."
+            }
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="aurora-bg"></div>
+
+    {% include "partials/nav.njk" %}
+
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12 x402-page">
+        <nav class="x402-crumbs" aria-label="Breadcrumb"><a href="/tools.html">Tools</a> <span aria-hidden="true">/</span> <span>x402 Token Security API: Token Checker</span></nav>
+        <section class="mv-page-header fade-in">
+            <h1 class="mv-h1 mb-4">x402 Token Security API: Token Checker</h1>
+            <p class="mv-lead x402-answer">The Messy Virgo Token Checker is <code>GET https://api.messyvirgo.com/api/v1/paid/token-security/compact</code>. It costs $0.10 USDC per call, paid on Base (eip155:8453) over x402 v2, and checks one token on Base, Ethereum or Robinhood Chain. It needs no API key and no subscription: an unpaid request gets HTTP 402 with the payment instructions, and after payment the API returns an on-chain security score, a verdict and a short summary.</p>
+            <ul class="x402-points">
+                <li>Endpoint: <code>GET /api/v1/paid/token-security/compact</code> with the required query parameters <code>chain</code> (<code>base</code>, <code>eth</code> or <code>robinhood</code>) and <code>contract_address</code>.</li>
+                <li>Price: $0.10 USDC per call. Other chains are refused before payment.</li>
+                <li>Output: KPIs, 0 to 100 scores, a verdict and a short summary.</li>
+            </ul>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="pricing-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="pricing-heading" class="mv-h2 mb-4">Pricing in USDC</h2>
+                <div class="x402-table-wrap"><table class="x402-table x402-prices">
+                <thead><tr><th scope="col">Product</th><th scope="col">Endpoint</th><th scope="col">Price per call</th><th scope="col">Chains</th></tr></thead><tbody>
+                <tr><th scope="row">Token Checker</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-security/compact</code></td><td data-label="Price per call">$0.10 USDC</td><td data-label="Chains">Base, Ethereum, Robinhood Chain</td></tr>
+                </tbody></table></div>
+                <p class="mv-body mt-4">Payment is x402 v2 in USDC on Base (eip155:8453), gasless for the buyer. There is no API key, no signup and no subscription.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="what-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="what-heading" class="mv-h2 mb-4">What the Token Checker checks</h2>
+                <p class="mv-body mb-4">The Token Checker scores one token from 0 to 100 for on-chain security. Higher means safer on the published rules. The check covers a simulated buy and sell, honeypot and sell-tax signals, owner, mint, pause and blacklist powers, the upgrade path, holder concentration, and liquidity-lock context.</p>
+                <p class="mv-body mb-4">The final score is a weighted sum of three pillars: Protocol Security at 60%, Holder Power Structure at 25%, and Liquidity Resilience at 15%. Verdict bands are strong signal at 80 or higher, watch from 50 up to but not including 80, and red flag below 50. A proven sell block, a sell tax of 50% or more, or unlocked liquidity on an immature token forces a red flag. Read the label together with confidence and flags.</p>
+                <p class="mv-body">The purchase holds the paid request for up to 45 seconds and answers 200 with the result. A slower run answers 202 with a free <code>wait_url</code>. A bought check may be a run finished earlier; the body says so in <code>is_cached</code> and <code>cache_age_seconds</code>.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="sample-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="sample-heading" class="mv-h2 mb-4">Sample JSON</h2>
+                <h3 class="mv-h3 x402-sample-title">Sample response: Token Checker (shortened)</h3>
+                <p class="mv-body mb-3 x402-sample-note">Shortened excerpt of the <code>example_output</code> for <code>security.compact</code> in the live product index. The sample token is AERO on Base. The full free sample is linked below.</p>
+                <pre class="x402-code" tabindex="0"><code>{
+ "process_id": "0e2c87b9-e21f-448e-a06c-b4e198f8aa69",
+ "lens_type": "security",
+ "outputs": [
+  {
+   "kind": "json",
+   "artifact_type": "kpis",
+   "content": {
+    "kpis": [
+     {
+      "id": "kpi_security_sell_check",
+      "name": "Sell check outcome",
+      "current": {
+       "value": "sellable",
+       "value_type": "string"
+      },
+      "tone": "positive",
+      "status": "ok"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "json",
+   "artifact_type": "scores",
+   "content": {
+    "scores": [
+     {
+      "id": "score_security_final",
+      "kind": "final",
+      "meta": null,
+      "name": "Final Security Score",
+      "unit": "score",
+      "value": 88.75,
+      "reason": "low_confidence_pillars",
+      "status": "partial",
+      "weight": null,
+      "category": "overall",
+      "components": [
+       {
+        "value": 100.0,
+        "weight": 0.6,
+        "score_id": "score_security_token_safety"
+       },
+       {
+        "value": 85.0,
+        "weight": 0.25,
+        "score_id": "score_security_holder_structure"
+       },
+       {
+        "value": 50.0,
+        "weight": 0.15,
+        "score_id": "score_security_liquidity_locks"
+       }
+      ],
+      "confidence": "low"
+     }
+    ],
+    "score_meta": {
+     "flags": [
+      "LP_LOCK_UNKNOWN"
+     ],
+     "verdict": {
+      "label": "strong_signal",
+      "one_liner": null,
+      "confidence": "low"
+     },
+     "confidence": "low"
+    }
+   }
+  },
+  {
+   "kind": "json",
+   "artifact_type": "narrative",
+   "content": {
+    "summary": "AERO presents a strong overall security posture as of late October 2026, anchored by a clean token contract: fresh wallets were able to buy and sell with zero tax, the contract cannot be upgraded, has no owner, and no role holder can pause transfers, blacklist addresses, or change the tax. The only minting path is scheduled protocol emissions from the Aerodrome Minter, a reviewed contract, rather than an owner power. Holder concentration is low, with the ten largest wallets holding a modest share of supply and labelled exchange wallets holding a large share, which is typical for a widely traded asset. Liquidity is adequate in absolute terms and the pools are mature, though depth relative to valuation is only moderate."
+   }
+  }
+ ],
+ "retrieved_at": "2026-10-27T14:12:57.944499Z",
+ "is_cached": false,
+ "status": "completed"
+}</code></pre>
+                <p class="mv-body x402-sample-link">Full free sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact</a></p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="compare-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="compare-heading" class="mv-h2 mb-4">Token Checker and AIDYOR</h2>
+                <p class="mv-body mb-4">AIDYOR is a direct x402 alternative for token security checks. The table compares publicly listed product details checked on 22 Dec 2026.</p>
+                <div class="x402-table-wrap"><table class="x402-table x402-compare">
+                <thead><tr><th scope="col"></th><th scope="col">Messy Virgo Token Checker</th><th scope="col">AIDYOR</th></tr></thead><tbody>
+                <tr><th scope="row">Focus</th><td data-label="Messy Virgo Token Checker">On-chain security check of one token: simulated buy and sell, honeypot and sell-tax signals, owner powers, holders and liquidity locks</td><td data-label="AIDYOR">0 to 100 safety score, honeypot and rug-pull scan</td></tr>
+                <tr><th scope="row">Chains</th><td data-label="Messy Virgo Token Checker">Base, Ethereum and Robinhood Chain</td><td data-label="AIDYOR">9 chains, including Base and Ethereum</td></tr>
+                <tr><th scope="row">Price for this check</th><td data-label="Messy Virgo Token Checker">$0.10 USDC per call</td><td data-label="AIDYOR">Lowest listed x402 price $0.05</td></tr>
+                <tr><th scope="row">x402 routes listed on x402-list.com</th><td data-label="Messy Virgo Token Checker">3 of 7 live routes listed (the listing still needs a sync)</td><td data-label="AIDYOR">1</td></tr>
+                <tr><th scope="row">Website</th><td data-label="Messy Virgo Token Checker">www.messyvirgo.com</td><td data-label="AIDYOR">aidyor.app</td></tr>
+                </tbody></table></div>
+                <p class="x402-note mt-4">Source: public x402-list.com listings checked live on 22 Dec 2026. The two products differ in scope, so prices are not directly comparable.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">FAQ</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="mv-h3 mb-2">How can an AI agent check if a Base token is a honeypot without an API key?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">An AI agent calls GET https://api.messyvirgo.com/api/v1/paid/token-security/compact with chain and contract_address. Without payment the API answers HTTP 402 with the payment instructions. The agent pays $0.10 in USDC on Base over x402 v2 and receives the security KPIs, scores, verdict and summary. No API key or signup is needed.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Which chains does the x402 Token Checker support?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">The Token Checker supports Base, Ethereum and Robinhood Chain. The chain parameter accepts base, eth or robinhood. Other chains are refused before payment.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">How much does the Token Checker cost?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">The Token Checker costs $0.10 USDC per call, paid on Base over x402 v2.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">What does the Token Checker return?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">It returns KPIs, 0 to 100 scores, a verdict (strong signal, watch or red flag) with a confidence level and flags, and a short written summary of the on-chain security findings.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Is there a free way to see the answer format first?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. The free sample at https://api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact shows a full Token Checker answer from the daily showcase run. The public app also shows the previous UTC day report for free.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading" class="mv-h2 mb-4">More x402 APIs from Messy Virgo</h2>
+                <ul class="x402-related">
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-due-diligence-api/">x402 Token Due Diligence API</a>: Scorecard, compact verdict and full report across 21 chains.</li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-crypto-market-context-api/">x402 Crypto Market Context API</a>: Macro regime, curated news and narrative momentum.</li>
+                    <li><a class="text-pink-400 hover:underline" href="/tools.html">All Messy Virgo tools</a>: overview of Wallet Roast, Token Checker, Market Mood and the x402 Agent API.</li>
+                </ul>
+                <p class="mv-body mt-6">Machine-readable catalog: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/llms.txt" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/llms.txt</a>, <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/.well-known/x402" target="_blank" rel="noopener noreferrer">x402 discovery</a> and <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a>.</p>
+                <p class="mv-body mt-4">None of these tools is investment advice. Data is best effort and can be wrong, delayed or incomplete. Messy Virgo and its team may hold tokens that these products rate.</p>
+            </div>
+        </section>
+    </main>
+
+    {% include "partials/footer.njk" %}
+    <script src="/js/main.js" defer></script>
+</body>
+</html>
