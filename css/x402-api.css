@@ -1,0 +1,194 @@
+/* Dedicated x402 API landing pages (Fixes 2, 22 Dec 2026). Uses the --mv-* tokens from base.css. */
+
+.x402-page code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 0.9em;
+    color: var(--mv-text-primary);
+    background: var(--mv-glass-bg-hover);
+    border: 1px solid var(--mv-glass-border);
+    border-radius: 4px;
+    padding: 0.05em 0.3em;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.x402-crumbs {
+    font-size: 0.875rem;
+    color: var(--mv-text-muted);
+    margin-bottom: -1.5rem;
+}
+
+.x402-crumbs a {
+    color: var(--mv-accent-pink);
+}
+
+.x402-crumbs a:hover {
+    text-decoration: underline;
+}
+
+.x402-answer {
+    line-height: 1.7;
+}
+
+.x402-points {
+    display: inline-block;
+    max-width: 44rem;
+    text-align: left;
+}
+
+.x402-points,
+.x402-related {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+    list-style: disc;
+    color: var(--mv-text-secondary);
+    line-height: 1.7;
+}
+
+.x402-points li + li,
+.x402-related li + li {
+    margin-top: 0.5rem;
+}
+
+.x402-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.x402-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    color: var(--mv-text-secondary);
+}
+
+.x402-table th,
+.x402-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid var(--mv-glass-border);
+    overflow-wrap: anywhere;
+}
+
+.x402-table thead th {
+    color: var(--mv-text-primary);
+    font-weight: 600;
+    border-bottom: 1px solid var(--mv-glass-border-hover);
+}
+
+.x402-table tbody th {
+    color: var(--mv-text-primary);
+    font-weight: 600;
+}
+
+.x402-sample-title {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.x402-sample-note {
+    font-size: 0.95rem;
+}
+
+.x402-sample-link {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    overflow-wrap: anywhere;
+}
+
+.x402-code {
+    max-width: 100%;
+    margin: 0;
+    padding: 0.9rem 1rem;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid var(--mv-glass-border);
+    border-radius: var(--mv-border-radius);
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: normal;
+    word-break: normal;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--mv-text-primary);
+}
+
+.x402-code code {
+    background: none;
+    border: 0;
+    padding: 0;
+    font-size: inherit;
+    white-space: inherit;
+}
+
+.x402-note {
+    font-size: 0.85rem;
+    color: var(--mv-text-muted);
+    line-height: 1.6;
+}
+
+/* Mobile: stack table rows as labelled blocks so nothing scrolls sideways at 360 px. */
+@media (max-width: 640px) {
+    .x402-table,
+    .x402-table tbody,
+    .x402-table tr,
+    .x402-table th,
+    .x402-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .x402-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+
+    .x402-table tr {
+        border: 1px solid var(--mv-glass-border);
+        border-radius: var(--mv-border-radius);
+        padding: 0.5rem 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .x402-table th,
+    .x402-table td {
+        border-bottom: 0;
+        padding: 0.3rem 0;
+    }
+
+    .x402-table tbody th {
+        color: var(--mv-accent-pink);
+        padding-bottom: 0.4rem;
+    }
+
+    .x402-table td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--mv-text-muted);
+    }
+
+    .x402-code {
+        font-size: 0.72rem;
+        padding: 0.75rem;
+    }
+}
+
+/* Link list on tools.html to the three landing pages. */
+.x402-landing-links {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+    list-style: disc;
+    color: var(--mv-text-secondary);
+    line-height: 1.7;
+}
+
+.x402-landing-links li + li {
+    margin-top: 0.5rem;
+}

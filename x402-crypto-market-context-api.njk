@@ -1,0 +1,324 @@
+---
+permalink: /x402-crypto-market-context-api/index.html
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>x402 Crypto Market Context API | Messy Virgo</title>
+    <meta name="title" content="x402 Crypto Market Context API | Messy Virgo">
+    <meta name="description" content="Crypto market context over x402: macro regime $0.01, curated news $0.01 and narrative momentum $0.02 USDC per call, paid on Base. No API key, no subscription.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.messyvirgo.com/x402-crypto-market-context-api/">
+    <meta property="og:title" content="x402 Crypto Market Context API | Messy Virgo">
+    <meta property="og:description" content="Crypto market context over x402: macro regime $0.01, curated news $0.01 and narrative momentum $0.02 USDC per call, paid on Base. No API key, no subscription.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/x402-crypto-market-context-api/">
+    <meta property="twitter:title" content="x402 Crypto Market Context API | Messy Virgo">
+    <meta property="twitter:description" content="Crypto market context over x402: macro regime $0.01, curated news $0.01 and narrative momentum $0.02 USDC per call, paid on Base. No API key, no subscription.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <link rel="canonical" href="https://www.messyvirgo.com/x402-crypto-market-context-api/">
+    {% include "partials/head-common.njk" %}
+    <link rel="stylesheet" href="/css/x402-api.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://www.messyvirgo.com/x402-crypto-market-context-api/#api",
+    "name": "Messy Virgo Crypto Market Context API (x402)",
+    "url": "https://www.messyvirgo.com/x402-crypto-market-context-api/",
+    "description": "Pay-per-call crypto market context for AI agents over x402 v2: macro regime score, curated crypto news and narrative momentum. Macro $0.01, news $0.01 and narratives $0.02 USDC per call, paid on Base.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any (HTTP API)",
+    "isAccessibleForFree": false,
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    },
+    "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://api.messyvirgo.com/llms.txt"
+    },
+    "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": "0.01",
+        "highPrice": "0.02",
+        "offerCount": 3,
+        "offers": [
+            {
+                "@type": "Offer",
+                "name": "Crypto macro context (macros/latest)",
+                "url": "https://api.messyvirgo.com/api/v1/paid/context/macros/latest",
+                "price": "0.01",
+                "priceCurrency": "USD",
+                "description": "0.01 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Curated crypto news (news/latest)",
+                "url": "https://api.messyvirgo.com/api/v1/paid/context/news/latest",
+                "price": "0.01",
+                "priceCurrency": "USD",
+                "description": "0.01 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Narrative momentum (narratives/trend)",
+                "url": "https://api.messyvirgo.com/api/v1/paid/context/narratives/trend",
+                "price": "0.02",
+                "priceCurrency": "USD",
+                "description": "0.02 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            }
+        ]
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": "https://www.messyvirgo.com/x402-crypto-market-context-api/",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How much does crypto market context cost over x402?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Macro context costs $0.01, curated news costs $0.01 and narrative momentum costs $0.02 USDC per call, paid on Base over x402 v2."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the macro context route return?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It returns a 0 to 100 Messy Virgo macro score and risk regime built from 20 indicators such as global liquidity, the Fed balance sheet, spot ETF and stablecoin flows, real yields, the USD and equities, adjusted for the day's news, with a written interpretation and the scheduled US macro events of the next 14 days."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the narrative momentum route measure?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It measures the market-cap momentum of 18 sector narratives, such as AI agents, DeFi, RWA, DePIN, layer 1 and 2, and memes, over 15, 30 and 60 days, against BTC, ETH and the altcoin market."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can a trading bot pull this context without an API key?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Without payment the API answers HTTP 402 with the payment instructions. The bot pays in USDC on Base over x402 v2 and receives the JSON snapshot. No API key or subscription is needed."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a free sample?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Each context route has a free sample one snapshot behind, for example https://api.messyvirgo.com/api/v1/public/reports/macro/latest."
+            }
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="aurora-bg"></div>
+
+    {% include "partials/nav.njk" %}
+
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12 x402-page">
+        <nav class="x402-crumbs" aria-label="Breadcrumb"><a href="/tools.html">Tools</a> <span aria-hidden="true">/</span> <span>x402 Crypto Market Context API</span></nav>
+        <section class="mv-page-header fade-in">
+            <h1 class="mv-h1 mb-4">x402 Crypto Market Context API</h1>
+            <p class="mv-lead x402-answer">Messy Virgo sells crypto market context over x402 in three routes: <code>GET https://api.messyvirgo.com/api/v1/paid/context/macros/latest</code> for $0.01, <code>/api/v1/paid/context/news/latest</code> for $0.01 and <code>/api/v1/paid/context/narratives/trend</code> for $0.02 USDC per call. Payment is USDC on Base (eip155:8453) over x402 v2, with no API key and no subscription.</p>
+            <ul class="x402-points">
+                <li>Macro: a 0 to 100 macro score and risk regime from 20 indicators, adjusted for the day's news, with a written interpretation and the scheduled US macro events of the next 14 days. Refreshed four times a day.</li>
+                <li>News: crypto news that moves markets, deduplicated and triaged in each six-hour window, with a news score, verdict and summary. Refreshed four times a day.</li>
+                <li>Narratives: market-cap momentum of 18 sector narratives over 15, 30 and 60 days, measured against BTC, ETH and the altcoin market. Updated daily.</li>
+            </ul>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="pricing-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="pricing-heading" class="mv-h2 mb-4">Pricing in USDC</h2>
+                <div class="x402-table-wrap"><table class="x402-table x402-prices">
+                <thead><tr><th scope="col">Product</th><th scope="col">Endpoint</th><th scope="col">Price per call</th><th scope="col">Chains</th></tr></thead><tbody>
+                <tr><th scope="row">Macro context</th><td data-label="Endpoint"><code>GET /api/v1/paid/context/macros/latest</code></td><td data-label="Price per call">$0.01 USDC</td><td data-label="Chains">Market-wide, not tied to one chain</td></tr>
+                <tr><th scope="row">Curated news</th><td data-label="Endpoint"><code>GET /api/v1/paid/context/news/latest</code></td><td data-label="Price per call">$0.01 USDC</td><td data-label="Chains">Market-wide, not tied to one chain</td></tr>
+                <tr><th scope="row">Narrative momentum</th><td data-label="Endpoint"><code>GET /api/v1/paid/context/narratives/trend</code></td><td data-label="Price per call">$0.02 USDC</td><td data-label="Chains">Market-wide, not tied to one chain</td></tr>
+                </tbody></table></div>
+                <p class="mv-body mt-4">Payment is x402 v2 in USDC on Base (eip155:8453), gasless for the buyer. There is no API key, no signup and no subscription.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="what-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="what-heading" class="mv-h2 mb-4">How agents call the context routes</h2>
+                <p class="mv-body mb-4">All three routes answer directly with the snapshot (sync delivery). Optional query parameters: <code>as_of</code> on all three routes, <code>include</code> on news, and <code>windows</code>, <code>baselines</code> and <code>narratives</code> on narratives.</p>
+                <p class="mv-body">Without payment the API answers HTTP 402 with a <code>PAYMENT-REQUIRED</code> header. After payment the agent gets the JSON snapshot. Every route has a free sample that is one snapshot behind, so an agent can inspect the answer shape first.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="sample-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="sample-heading" class="mv-h2 mb-4">Sample JSON</h2>
+                <h3 class="mv-h3 x402-sample-title">Sample response: macro context</h3>
+                <p class="mv-body mb-3 x402-sample-note">The <code>example_output</code> for <code>context.macro</code> in the live product index, an excerpt of a real delivered body.</p>
+                <pre class="x402-code" tabindex="0"><code>{
+ "snapshot_date": "2026-09-11",
+ "observed": {
+  "score": 64.0,
+  "regime_label": "R+"
+ },
+ "news_overlay": {
+  "status": "active",
+  "effective_qa_points": 2.0
+ },
+ "effective": {
+  "score": 66.0,
+  "regime_label": "R+"
+ },
+ "interpretation": {
+  "summary": "Liquidity easing, breadth improving."
+ },
+ "events": {
+  "clear_runway_state": "clear_until_next_window",
+  "next_critical_event": {
+   "title": "US CPI",
+   "scheduled_at": "2026-09-15T12:30:00Z"
+  }
+ }
+}</code></pre>
+                <p class="mv-body x402-sample-link mb-6">Full free sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/reports/macro/latest" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/api/v1/public/reports/macro/latest</a></p>
+                <h3 class="mv-h3 x402-sample-title">Sample response: curated news</h3>
+                <p class="mv-body mb-3 x402-sample-note">The <code>example_output</code> for <code>context.news</code> in the live product index, an excerpt of a real delivered body.</p>
+                <pre class="x402-code" tabindex="0"><code>{
+ "snapshot_date": "2026-09-11",
+ "news_score_final": 54.0,
+ "news_verdict": "neutral",
+ "news_title": "ETF flows steady, regulation quiet",
+ "curated_items": [
+  {
+   "headline": "Spot ETF inflows continue",
+   "materiality": "medium"
+  }
+ ]
+}</code></pre>
+                <p class="mv-body x402-sample-link mb-6">Full free sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/reports/news/latest" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/api/v1/public/reports/news/latest</a></p>
+                <h3 class="mv-h3 x402-sample-title">Sample response: narrative momentum</h3>
+                <p class="mv-body mb-3 x402-sample-note">The <code>example_output</code> for <code>context.narratives</code> in the live product index, an excerpt of a real delivered body.</p>
+                <pre class="x402-code" tabindex="0"><code>{
+ "snapshot_date": "2026-09-11",
+ "windows_days": [
+  15,
+  30
+ ],
+ "baselines": {
+  "btc": {
+   "baseline_id": "btc",
+   "change_pct_by_window": {
+    "15": -6.9,
+    "30": -4.4
+   }
+  }
+ },
+ "narratives": [
+  {
+   "narrative_id": "ai-agents",
+   "narrative_label": "AI Agents",
+   "change_pct_by_window": {
+    "15": 16.4,
+    "30": 23.8
+   },
+   "relative_pp_by_baseline": {
+    "btc": {
+     "60": 0.0,
+     "30": -0.5,
+     "15": 3.2,
+     "0": 28.0
+    }
+   }
+  }
+ ]
+}</code></pre>
+                <p class="mv-body x402-sample-link">Full free sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/reports/narratives/trend" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/api/v1/public/reports/narratives/trend</a></p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="compare-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="compare-heading" class="mv-h2 mb-4">Crypto Market Context and Tollkit</h2>
+                <p class="mv-body mb-4">Tollkit is a direct x402 alternative for crypto market data. The table compares publicly listed product details checked on 22 Dec 2026.</p>
+                <div class="x402-table-wrap"><table class="x402-table x402-compare">
+                <thead><tr><th scope="col"></th><th scope="col">Messy Virgo Crypto Market Context</th><th scope="col">Tollkit</th></tr></thead><tbody>
+                <tr><th scope="row">Focus</th><td data-label="Messy Virgo Crypto Market Context">Macro regime score, curated crypto news with a news score, and narrative momentum</td><td data-label="Tollkit">Crypto news with a mood read, market pulse, on-chain checks</td></tr>
+                <tr><th scope="row">Chains</th><td data-label="Messy Virgo Crypto Market Context">Payment in USDC on Base; the context itself is market-wide</td><td data-label="Tollkit">Base and Solana</td></tr>
+                <tr><th scope="row">Price</th><td data-label="Messy Virgo Crypto Market Context">$0.01 macro, $0.01 news, $0.02 narratives, USDC per call</td><td data-label="Tollkit">Lowest listed x402 price $0.001</td></tr>
+                <tr><th scope="row">x402 routes listed on x402-list.com</th><td data-label="Messy Virgo Crypto Market Context">3 of 7 live routes listed (the three context routes)</td><td data-label="Tollkit">11</td></tr>
+                <tr><th scope="row">Website</th><td data-label="Messy Virgo Crypto Market Context">www.messyvirgo.com</td><td data-label="Tollkit">tollkit.dev</td></tr>
+                </tbody></table></div>
+                <p class="x402-note mt-4">Source: public x402-list.com listings checked live on 22 Dec 2026. The two products differ in scope, so prices are not directly comparable.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">FAQ</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="mv-h3 mb-2">How much does crypto market context cost over x402?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Macro context costs $0.01, curated news costs $0.01 and narrative momentum costs $0.02 USDC per call, paid on Base over x402 v2.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">What does the macro context route return?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">It returns a 0 to 100 Messy Virgo macro score and risk regime built from 20 indicators such as global liquidity, the Fed balance sheet, spot ETF and stablecoin flows, real yields, the USD and equities, adjusted for the day&#x27;s news, with a written interpretation and the scheduled US macro events of the next 14 days.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">What does the narrative momentum route measure?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">It measures the market-cap momentum of 18 sector narratives, such as AI agents, DeFi, RWA, DePIN, layer 1 and 2, and memes, over 15, 30 and 60 days, against BTC, ETH and the altcoin market.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Can a trading bot pull this context without an API key?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. Without payment the API answers HTTP 402 with the payment instructions. The bot pays in USDC on Base over x402 v2 and receives the JSON snapshot. No API key or subscription is needed.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Is there a free sample?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. Each context route has a free sample one snapshot behind, for example https://api.messyvirgo.com/api/v1/public/reports/macro/latest.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading" class="mv-h2 mb-4">More x402 APIs from Messy Virgo</h2>
+                <ul class="x402-related">
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-security-api/">x402 Token Security API</a>: The focused on-chain security check for one token.</li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-due-diligence-api/">x402 Token Due Diligence API</a>: Scorecard, compact verdict and full report across 21 chains.</li>
+                    <li><a class="text-pink-400 hover:underline" href="/tools.html">All Messy Virgo tools</a>: overview of Wallet Roast, Token Checker, Market Mood and the x402 Agent API.</li>
+                </ul>
+                <p class="mv-body mt-6">Machine-readable catalog: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/llms.txt" target="_blank" rel="noopener noreferrer">api.messyvirgo.com/llms.txt</a>, <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/.well-known/x402" target="_blank" rel="noopener noreferrer">x402 discovery</a> and <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a>.</p>
+                <p class="mv-body mt-4">None of these tools is investment advice. Data is best effort and can be wrong, delayed or incomplete. Messy Virgo and its team may hold tokens that these products rate.</p>
+            </div>
+        </section>
+    </main>
+
+    {% include "partials/footer.njk" %}
+    <script src="/js/main.js" defer></script>
+</body>
+</html>

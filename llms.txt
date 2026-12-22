@@ -8,6 +8,24 @@ Every $MESSY swap pays a 4.95% tax: 1.25% reflections to holders, and 3.70% to t
 
 Fund OS is a discontinued project of the founders.
 
+## Live x402 Paid Endpoints (Base host: https://api.messyvirgo.com)
+
+Pay-per-request in USDC on Base (eip155:8453, x402 v2, no API key or subscription required):
+
+- GET /api/v1/paid/context/macros/latest ($0.01 USDC): 0-100 macro regime score from 20 indicators plus scheduled US macro events of the next 14 days
+- GET /api/v1/paid/context/news/latest ($0.01 USDC): triaged crypto news for each six-hour window, with a news score, verdict and summary
+- GET /api/v1/paid/context/narratives/trend ($0.02 USDC): market-cap momentum of 18 sector narratives over 15, 30 and 60 days against BTC, ETH and the altcoin market
+- GET /api/v1/paid/token-due-diligence/scorecard ($0.10 USDC): up to 106 KPIs and 9 scores across 21 chains, 16 of them EVM
+- GET /api/v1/paid/token-due-diligence/compact ($0.15 USDC): scorecard plus analyst verdict (strong signal, watch, weak or red flag)
+- GET /api/v1/paid/token-due-diligence/report ($0.50 USDC): full written token due-diligence report, in any of 12 languages at the same price
+- GET /api/v1/paid/token-security/compact ($0.10 USDC): Token Checker, on-chain security check on Base, Ethereum and Robinhood Chain
+
+## x402 API pages
+
+- Token Checker: https://www.messyvirgo.com/x402-token-security-api/
+- Token Due Diligence: https://www.messyvirgo.com/x402-token-due-diligence-api/
+- Crypto Market Context: https://www.messyvirgo.com/x402-crypto-market-context-api/
+
 ## Canonical pages
 
 - Token: https://www.messyvirgo.com/messy-virgo-coin.html
@@ -19,4 +37,6 @@ Fund OS is a discontinued project of the founders.
 ## Agent indexes
 
 - API product index, prices, chains, and payment flow: https://api.messyvirgo.com/llms.txt
+- x402 discovery catalog (JSON): https://api.messyvirgo.com/.well-known/x402
+- OpenAPI spec: https://api.messyvirgo.com/openapi.json
 - App overview: https://app.messyvirgo.com/llms.txt
