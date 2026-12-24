@@ -6,8 +6,6 @@ $MESSY contract on Base: 0x09f87f948c88848363b124c9099cbb58e4cc7cb6
 
 Every $MESSY swap pays a 4.95% tax: 1.25% reflections to holders, and 3.70% to the treasury. The 3.70% treasury tax is collected in $MESSY.
 
-Fund OS is a discontinued project of the founders.
-
 ## Live x402 Paid Endpoints (Base host: https://api.messyvirgo.com)
 
 Pay-per-request in USDC on Base (eip155:8453, x402 v2, no API key or subscription required):
