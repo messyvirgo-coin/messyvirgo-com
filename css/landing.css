@@ -889,5 +889,8 @@ footer.site .links { display: flex; gap: 18px; flex-wrap: wrap; }
   .hero { justify-content: flex-start; min-height: 0; }
   .hero .cta .btn:nth-child(2) { grid-column: span 2; }
 }
-.step-card code.ca-full { display: inline-block; font-size: 12.5px; margin-top: 4px; overflow-wrap: normal; word-break: keep-all; }
+.step-card code.ca-full { display: inline-block; max-width: 100%; font-size: 12.5px; margin-top: 4px; overflow-wrap: anywhere; word-break: break-all; }
 .faq-item code { overflow-wrap: anywhere; word-break: break-all; }
+@media (max-width: 400px) {
+  .step-card code.ca-full { font-size: 11px; }
+}
