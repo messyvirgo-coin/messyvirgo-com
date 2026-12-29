@@ -107,6 +107,64 @@ permalink: /
         "url": "https://www.messyvirgo.com/"
     }
     </script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://www.messyvirgo.com/#faq",
+        "url": "https://www.messyvirgo.com/#faq",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is the official $MESSY contract address?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The official $MESSY contract on Base is 0x09f87F948C88848363B124C9099CbB58E4Cc7cB6. Always check this address before you swap, and ignore look-alike tickers. You can see the chart on DexTools."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I buy $MESSY?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use a Base wallet with ETH for gas, open the Aerodrome swap, set slippage to 4.95%, and confirm the contract address above."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Why do I need 4.95% slippage?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Every $MESSY swap pays a 4.95% tax: 1.25% reflections to holders, and 3.70% to the treasury. Set slippage to 4.95% on Aerodrome so your swap can go through."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is ownership of the contract renounced?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Ownership of the $MESSY contract is renounced. You can check the renounce transaction on BaseScan."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Who is behind Messy Virgo?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Messy Virgo is backed by the Messy Virgo Verein, a Swiss association. You can read more on the association page."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Which tools are free?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Wallet Roast is free and needs no account. Token Checker and Market Mood have a free previous-day view in the app. The x402 API is pay-per-use for AI agents."
+                }
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -125,6 +183,8 @@ permalink: /
 
 <a class="skip-link" href="#main">Skip to content</a>
 
+<div class="announce-bar" role="region" aria-label="Announcement"><a href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer">Wallet Roast is live. Paste a wallet and see what Messy says.</a></div>
+
 {% include "partials/nav.njk" %}
 
 <main id="main">
@@ -140,13 +200,13 @@ permalink: /
     <div class="hero-copy">
       <span class="eyebrow">$MESSY on Base · Community first</span>
       <h1>Come for the chaos.<br><span class="grad">Stay for the signal.</span></h1>
-      <p class="lead">A community token on Base with live tools: Wallet Roast, Token Checker, daily Market Mood and a pay-per-use API for AI agents.</p>
+      <p class="lead">Roast your wallet, check a token's security, read the daily Market Mood, or plug AI agents into our pay-per-use API.</p>
       <div class="cta">
-        <a class="btn btn-pink" href="https://t.me/messyvirgo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-tg"/></svg>Join Telegram</a>
-        <a class="btn btn-white" href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-fire"/></svg>Roast your Wallet</a>
-        <a class="btn btn-ghost" href="/tools.html">See all four tools</a>
-      </div>
-      <div class="meta">
+                <a class="btn btn-pink" href="https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6" target="_blank" rel="noopener noreferrer">Swap $MESSY on Base</a>
+                <a class="btn btn-white" href="https://t.me/messyvirgo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-tg"/></svg>Join Telegram</a>
+                <a class="hero-textlink" href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer">Roast your Wallet</a>
+            </div>
+            <div class="meta">
         <span><svg aria-hidden="true"><use href="#i-check"/></svg>Audited by SolidProof</span>
         <span><svg aria-hidden="true"><use href="#i-check"/></svg>Ownership renounced</span>
         <span><svg aria-hidden="true"><use href="#i-check"/></svg>Swiss association</span>
@@ -155,7 +215,46 @@ permalink: /
   </div>
 </section>
 
-<section class="sec community" id="community">
+    <section class="proof proof-top" id="proof" aria-label="Proof">
+  <div class="wrap">
+    <span class="lbl">Check it yourself</span>
+    <div class="proof-list">
+      <a href="/association.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Swiss association (Verein)</a>
+      <a href="https://app.solidproof.io/projects/messyvirgo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>SolidProof audit &amp; KYC</a>
+      <a href="https://basescan.org/tx/0xaedf84bbbd11e746d860c95b64c5d0e2c7cace6c066b68095744f9850fd401e5" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>Ownership renounced</a>
+      <a href="/treasury.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Public safes</a>
+      <a href="/buildlog.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Build log</a>
+    </div>
+  </div>
+</section>
+
+    <section class="sec steps-sec" id="how-it-works" aria-labelledby="how-title">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="eyebrow">How it works</span>
+                <h2 id="how-title">Three steps to get started</h2>
+            </div>
+            <ol class="steps-grid">
+                <li class="step-card">
+                    <span class="step-num">1</span>
+                    <h3>Try a free tool</h3>
+                    <p>Start with <a href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer">Wallet Roast</a> or the <a href="https://app.messyvirgo.com/due-diligence/security" target="_blank" rel="noopener noreferrer">Token Checker</a>. No sign-up needed for Wallet Roast.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-num">2</span>
+                    <h3>Check the proofs</h3>
+                    <p>See the <a href="https://app.solidproof.io/projects/messyvirgo" target="_blank" rel="noopener noreferrer">SolidProof audit</a>, the <a href="https://basescan.org/tx/0xaedf84bbbd11e746d860c95b64c5d0e2c7cace6c066b68095744f9850fd401e5" target="_blank" rel="noopener noreferrer">renounced ownership</a> and the <a href="/treasury.html">public Safes</a> for yourself.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-num">3</span>
+                    <h3>Swap $MESSY on Base</h3>
+                    <p>Swap on <a href="https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6" target="_blank" rel="noopener noreferrer">Aerodrome</a> and check the contract address first:<br><code class="ca-full">0x09f87F948C88848363B124C9099CbB58E4Cc7cB6</code></p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="sec community" id="community">
   <div class="wrap">
     <div class="split-head">
       <div class="sec-head">
@@ -209,7 +308,7 @@ permalink: /
       <div class="sec-head">
         <span class="eyebrow">Play &amp; check</span>
         <h2>Messy's Tools</h2>
-        <p>Start with a laugh, stay for the data. Three ways to put Messy to work.</p>
+        <p>Start with a laugh, stay for the data. Four ways to put Messy to work.</p>
       </div>
       <figure class="section-art">
         <picture>
@@ -226,6 +325,12 @@ permalink: /
         <a class="btn btn-pink" href="https://roast.messyvirgo.com" target="_blank" rel="noopener noreferrer">Roast your Wallet</a>
       </div>
       <div class="tool">
+                    <span class="tag">Security check</span>
+                    <h3>Token Checker</h3>
+                    <p>Score one token from 0 to 100 for on-chain security, with a clear verdict and the flags behind it.</p>
+                    <a class="btn btn-ghost" href="https://app.messyvirgo.com/due-diligence/security" target="_blank" rel="noopener noreferrer">Open Token Checker</a>
+                </div>
+                <div class="tool">
         <span class="tag">Every day</span>
         <h3>Daily Free Reports</h3>
         <p>Market mood, news and narratives, served fresh in the Messy Virgo app.</p>
@@ -273,7 +378,42 @@ permalink: /
   </div>
 </section>
 
-<section class="buy" id="buy">
+<section class="sec faq-sec" id="faq" aria-labelledby="faq-title">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="eyebrow">Before you buy</span>
+                <h2 id="faq-title">Questions buyers ask</h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>What is the official $MESSY contract address?</summary>
+                    <p>The official $MESSY contract on Base is <code>0x09f87F948C88848363B124C9099CbB58E4Cc7cB6</code>. Always check this address before you swap, and ignore look-alike tickers. You can see the chart on <a href="https://www.dextools.io/app/token/messy" target="_blank" rel="noopener noreferrer">DexTools</a>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I buy $MESSY?</summary>
+                    <p>Use a Base wallet with ETH for gas, open the <a href="https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6" target="_blank" rel="noopener noreferrer">Aerodrome swap</a>, set slippage to 4.95%, and confirm the contract address above.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Why do I need 4.95% slippage?</summary>
+                    <p>Every $MESSY swap pays a 4.95% tax: 1.25% reflections to holders, and 3.70% to the treasury. Set slippage to 4.95% on Aerodrome so your swap can go through.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is ownership of the contract renounced?</summary>
+                    <p>Yes. Ownership of the $MESSY contract is renounced. You can check the <a href="https://basescan.org/tx/0xaedf84bbbd11e746d860c95b64c5d0e2c7cace6c066b68095744f9850fd401e5" target="_blank" rel="noopener noreferrer">renounce transaction on BaseScan</a>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Who is behind Messy Virgo?</summary>
+                    <p>Messy Virgo is backed by the Messy Virgo Verein, a Swiss association. You can read more on the <a href="/association.html">association page</a>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Which tools are free?</summary>
+                    <p>Wallet Roast is free and needs no account. Token Checker and Market Mood have a free previous-day view in the app. The x402 API is pay-per-use for AI agents.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="buy" id="buy">
   <div class="wrap">
     <div class="buy-box">
       <div>
@@ -290,6 +430,16 @@ permalink: /
           <a class="btn btn-ghost" href="https://www.dextools.io/app/en/token/messy" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-chart"/></svg>Chart on DexTools</a>
         </div>
         <div class="note">Set slippage to 4.95% on Aerodrome. <a href="https://basescan.org/token/0x09f87f948c88848363b124c9099cbb58e4cc7cb6" target="_blank" rel="noopener noreferrer">View on BaseScan →</a></div>
+                    <div class="proof proof-inline" aria-label="Check it yourself">
+                        <span class="lbl">Check it yourself</span>
+                        <div class="proof-list">
+                            <a href="/association.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Swiss association (Verein)</a>
+                            <a href="https://app.solidproof.io/projects/messyvirgo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>SolidProof audit &amp; KYC</a>
+                            <a href="https://basescan.org/tx/0xaedf84bbbd11e746d860c95b64c5d0e2c7cace6c066b68095744f9850fd401e5" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>Ownership renounced</a>
+                            <a href="/treasury.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Public safes</a>
+                            <a href="/buildlog.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Build log</a>
+                        </div>
+                    </div>
       </div>
       <div class="chart-live">
         <iframe
@@ -306,21 +456,10 @@ permalink: /
 </section>
 </main>
 
-<section class="proof" id="proof" aria-label="Proof">
-  <div class="wrap">
-    <span class="lbl">Check it yourself</span>
-    <div class="proof-list">
-      <a href="/association.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Swiss association (Verein)</a>
-      <a href="https://app.solidproof.io/projects/messyvirgo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>SolidProof audit &amp; KYC</a>
-      <a href="https://basescan.org/tx/0xaedf84bbbd11e746d860c95b64c5d0e2c7cace6c066b68095744f9850fd401e5" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-check"/></svg>Ownership renounced</a>
-      <a href="/treasury.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Public safes</a>
-      <a href="/buildlog.html"><svg aria-hidden="true"><use href="#i-check"/></svg>Build log</a>
-    </div>
-  </div>
-</section>
 <footer class="site">
   <div class="wrap">
     <span>&copy; 2025-26 $MESSY. All rights reserved.</span>
+            <p class="footer-updates">Daily updates: the Market Mood every day on <a href="https://t.me/messyvirgo" target="_blank" rel="noopener noreferrer">Telegram</a> and <a href="https://x.com/MessyVirgoCoin" target="_blank" rel="noopener noreferrer">X</a>.</p>
     <div>
       <div class="links">
         <a href="/messy-virgo-coin.html">Token</a>
