@@ -184,7 +184,7 @@ permalink: /crypto-macro-news-api-for-trading-bots/index.html
                 <h2 id="macro-heading" class="mv-h2 mb-4">Macro regime</h2>
 <p class="mv-body mb-4 break-words [overflow-wrap:anywhere]"><code>GET https://api.messyvirgo.com/api/v1/paid/context/macros/latest</code>, $0.01 USDC per call.</p>
 <p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">It returns a 0 to 100 Messy Virgo macro score and risk regime built from 20 indicators (global liquidity, Fed balance sheet, spot ETF and stablecoin flows, real yields, USD, equities), adjusted for the day's news, with a written interpretation and the scheduled US macro events of the next 14 days (FOMC, CPI, jobs, PCE, GDP, PPI). It is refreshed four times a day.</p>
-<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">Top-level fields in the free sample: <code>snapshot_date</code>, <code>observed</code>, <code>news_overlay</code>, <code>effective</code>, <code>interpretation</code>, <code>events</code>.</p>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">Top-level fields in the free sample: <code>snapshot_date</code>, <code>synced_at</code>, <code>observed</code>, <code>news_overlay</code>, <code>effective</code>, <code>interpretation</code>, <code>events</code>.</p>
 <p class="mv-body break-words [overflow-wrap:anywhere]">Optional query parameter: <code>as_of</code> (ISO date YYYY-MM-DD, defaults to the latest snapshot).</p>
             </div>
         </section>

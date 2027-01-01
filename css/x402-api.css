@@ -1,5 +1,9 @@
 /* Dedicated x402 API landing pages (Fixes 2, 22 Dec 2026). Uses the --mv-* tokens from base.css. */
 
+.x402-page {
+    font-feature-settings: "calt" 0;
+}
+
 .x402-page code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
     font-size: 0.9em;
