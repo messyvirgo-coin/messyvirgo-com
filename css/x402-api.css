@@ -127,6 +127,46 @@
     .x402-table:not(.x402-table-fit) td[data-label="Endpoint"] {
         min-width: 27rem;
     }
+
+    .x402-table.x402-table-hub tbody th:has(code),
+    .x402-table.x402-table-hub td[data-label="Free sample"] {
+        min-width: 10rem;
+        width: 10rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="What it returns"] {
+        min-width: 11.5rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="Query parameters"] {
+        min-width: 10.75rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="Query parameters"] code {
+        overflow-wrap: normal;
+        word-break: normal;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .x402-table.x402-table-hub tbody th:has(code),
+    .x402-table.x402-table-hub td[data-label="Free sample"] {
+        min-width: 7rem;
+        width: 7rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="What it returns"] {
+        min-width: 9.25rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="Query parameters"] {
+        min-width: 10.75rem;
+    }
+
+    .x402-table.x402-table-hub td[data-label="Query parameters"] code {
+        overflow-wrap: normal;
+        word-break: normal;
+    }
 }
 
 .x402-table .x402-col-price {
@@ -227,8 +267,13 @@
     }
 
     .x402-table th:has(code),
-    .x402-table td:has(code) {
+    .x402-table td:has(code),
+    .x402-table.x402-table-hub tbody th:has(code),
+    .x402-table.x402-table-hub td[data-label="Free sample"],
+    .x402-table.x402-table-hub td[data-label="What it returns"],
+    .x402-table.x402-table-hub td[data-label="Query parameters"] {
         min-width: 0;
+        width: auto;
     }
 
     .x402-table td[data-label]::before {
