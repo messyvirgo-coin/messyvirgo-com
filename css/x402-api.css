@@ -88,7 +88,9 @@
     vertical-align: top;
     padding: 0.65rem 0.75rem;
     border-bottom: 1px solid var(--mv-glass-border);
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: none;
 }
 
 .x402-table thead th {
@@ -100,6 +102,31 @@
 .x402-table tbody th {
     color: var(--mv-text-primary);
     font-weight: 600;
+}
+
+.x402-table tbody th:not(:has(code)) {
+    min-width: 7rem;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.x402-table code {
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+@media (min-width: 768px) {
+    .x402-table td[data-label="Endpoint"],
+    .x402-table td[data-label="Free sample"],
+    .x402-table tbody th:has(code) {
+        min-width: 14rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .x402-table:not(.x402-table-fit) td[data-label="Endpoint"] {
+        min-width: 27rem;
+    }
 }
 
 .x402-table .x402-col-price {
@@ -187,9 +214,21 @@
         padding: 0.3rem 0;
     }
 
-    .x402-table tbody th {
+    .x402-table tbody th,
+    .x402-table tbody th:not(:has(code)) {
         color: var(--mv-accent-pink);
         padding-bottom: 0.4rem;
+        white-space: normal;
+        min-width: 0;
+    }
+
+    .x402-table code {
+        white-space: normal;
+    }
+
+    .x402-table th:has(code),
+    .x402-table td:has(code) {
+        min-width: 0;
     }
 
     .x402-table td[data-label]::before {
