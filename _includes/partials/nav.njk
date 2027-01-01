@@ -12,7 +12,6 @@
 {% set isTrust = isAssociation or isTreasury or isFounders %}
 {% set swapUrl = 'https://app.aero.xyz/swap?to=8453-0x09f87F948C88848363B124C9099CbB58E4Cc7cB6' %}
 {% set appUrl = 'https://app.messyvirgo.com/' %}
-{% set rewindUrl = 'https://rewind.messyvirgo.com/' %}
 
 <header class="site-header" id="navbar">
   <div class="site-header-bar">
@@ -34,7 +33,6 @@
 
       <a href="/tools.html"{% if isTools %} aria-current="page"{% endif %}>Tools</a>
       <a href="/messy-virgo-coin.html"{% if isToken %} aria-current="page"{% endif %}>Token</a>
-      <a href="{{ rewindUrl }}" target="_blank" rel="noopener noreferrer">Rewind</a>
 
       <div class="site-drop site-drop-end{% if isTrust %} is-current{% endif %}">
         <button type="button" class="site-drop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="trust-menu">Trust</button>
@@ -67,7 +65,6 @@
     <a href="/blog/"{% if isBlog %} aria-current="page"{% endif %}>Blog</a>
     <a href="/tools.html"{% if isTools %} aria-current="page"{% endif %}>Tools</a>
     <a href="/messy-virgo-coin.html"{% if isToken %} aria-current="page"{% endif %}>Token</a>
-    <a href="{{ rewindUrl }}" target="_blank" rel="noopener noreferrer">Rewind</a>
     <p class="site-mobile-label">Trust</p>
     <a href="/association.html"{% if isAssociation %} aria-current="page"{% endif %}>Association</a>
     <a href="/treasury.html"{% if isTreasury %} aria-current="page"{% endif %}>Safes &amp; Vesting</a>
