@@ -24,6 +24,17 @@ Pay-per-request in USDC on Base (eip155:8453, x402 v2, no API key or subscriptio
 - Token Due Diligence: https://www.messyvirgo.com/x402-token-due-diligence-api/
 - Crypto Market Context: https://www.messyvirgo.com/x402-crypto-market-context-api/
 
+## Answers to buyer questions (x402)
+
+- All 7 x402 data endpoints on Base, with prices and parameters: https://www.messyvirgo.com/x402-crypto-data-endpoints-on-base/
+- How an AI agent pays for crypto data via an API without signing up: https://www.messyvirgo.com/pay-for-crypto-data-api-without-signup/
+- Crypto token due diligence API without an API key: https://www.messyvirgo.com/crypto-token-due-diligence-api-without-api-key/
+- API to check if a Base token is a honeypot: https://www.messyvirgo.com/check-base-token-honeypot-api/
+- Token risk score API for Base and Ethereum: https://www.messyvirgo.com/token-risk-score-api-base-ethereum/
+- Pay-per-call crypto macro regime and news feed for trading bots: https://www.messyvirgo.com/crypto-macro-news-api-for-trading-bots/
+- Automated crypto narrative momentum API: https://www.messyvirgo.com/crypto-narrative-momentum-api/
+- On-chain holder concentration data per call: https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/
+
 ## Canonical pages
 
 - Token: https://www.messyvirgo.com/messy-virgo-coin.html

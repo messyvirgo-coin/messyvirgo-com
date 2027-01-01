@@ -1,0 +1,258 @@
+---
+permalink: /token-risk-score-api-base-ethereum/index.html
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Token Risk Score API for Base and Ethereum | Messy Virgo</title>
+    <meta name="title" content="Token Risk Score API for Base and Ethereum | Messy Virgo">
+    <meta name="description" content="Token risk scores from 0 to 100 per call over x402: the Token Checker on Base and Ethereum for $0.10 USDC, and due diligence scores on 21 chains, no API key.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.messyvirgo.com/token-risk-score-api-base-ethereum/">
+    <meta property="og:title" content="Token Risk Score API for Base and Ethereum | Messy Virgo">
+    <meta property="og:description" content="Token risk scores from 0 to 100 per call over x402: the Token Checker on Base and Ethereum for $0.10 USDC, and due diligence scores on 21 chains, no API key.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/token-risk-score-api-base-ethereum/">
+    <meta property="twitter:title" content="Token Risk Score API for Base and Ethereum | Messy Virgo">
+    <meta property="twitter:description" content="Token risk scores from 0 to 100 per call over x402: the Token Checker on Base and Ethereum for $0.10 USDC, and due diligence scores on 21 chains, no API key.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <link rel="canonical" href="https://www.messyvirgo.com/token-risk-score-api-base-ethereum/">
+    {% include "partials/head-common.njk" %}
+    <link rel="stylesheet" href="/css/x402-api.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Is there a token risk score API for Base and Ethereum smart contracts?",
+    "description": "Token risk scores from 0 to 100 per call over x402: the Token Checker on Base and Ethereum for $0.10 USDC, and due diligence scores on 21 chains, no API key.",
+    "url": "https://www.messyvirgo.com/token-risk-score-api-base-ethereum/",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": "https://www.messyvirgo.com/token-risk-score-api-base-ethereum/",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Is there a token risk score API for Base and Ethereum?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The Token Checker scores one token on Base, Ethereum or Robinhood Chain from 0 to 100 for on-chain security, for $0.10 USDC per call over x402."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the score cover performance as well as security?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Token Checker covers on-chain security. The due diligence scorecard adds performance KPIs and scores, such as trend, momentum, liquidity and relative strength."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can an agent get the score without an API key?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The agent pays per call in USDC on Base over x402 v2. There is no API key and no subscription."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Where are the score definitions?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Score definitions: https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/scores. KPI definitions: https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/kpis."
+            }
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.messyvirgo.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools",
+            "item": "https://www.messyvirgo.com/tools.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Token risk score API",
+            "item": "https://www.messyvirgo.com/token-risk-score-api-base-ethereum/"
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://www.messyvirgo.com/token-risk-score-api-base-ethereum/#api",
+    "name": "Messy Virgo token risk scores (x402)",
+    "url": "https://www.messyvirgo.com/token-risk-score-api-base-ethereum/",
+    "description": "Token risk scores from 0 to 100 per call over x402: the Token Checker on Base and Ethereum for $0.10 USDC, and due diligence scores on 21 chains, no API key.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any (HTTP API)",
+    "isAccessibleForFree": false,
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    },
+    "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://api.messyvirgo.com/llms.txt"
+    },
+    "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": "0.10",
+        "highPrice": "0.15",
+        "offerCount": 3,
+        "offers": [
+            {
+                "@type": "Offer",
+                "name": "Token Checker (token-security/compact)",
+                "url": "https://api.messyvirgo.com/api/v1/paid/token-security/compact",
+                "price": "0.10",
+                "priceCurrency": "USD",
+                "description": "0.10 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Token due diligence scorecard",
+                "url": "https://api.messyvirgo.com/api/v1/paid/token-due-diligence/scorecard",
+                "price": "0.10",
+                "priceCurrency": "USD",
+                "description": "0.10 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Token due diligence compact",
+                "url": "https://api.messyvirgo.com/api/v1/paid/token-due-diligence/compact",
+                "price": "0.15",
+                "priceCurrency": "USD",
+                "description": "0.15 USD per request, paid in USDC on Base via x402.",
+                "availability": "https://schema.org/InStock"
+            }
+        ]
+    }
+}
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="aurora-bg"></div>
+
+    {% include "partials/nav.njk" %}
+
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12 x402-page">
+        <nav class="x402-crumbs" aria-label="Breadcrumb"><a href="/tools.html">Tools</a> <span aria-hidden="true">/</span> <span>Token risk score API</span></nav>
+        <section class="mv-page-header fade-in">
+            <h1 class="mv-h1 mb-4">Is there a token risk score API for Base and Ethereum smart contracts?</h1>
+            <p class="mv-lead x402-answer">Yes. The Messy Virgo Token Checker returns 0 to 100 on-chain security scores and a verdict for one token on Base, Ethereum or Robinhood Chain, for $0.10 USDC per call over x402. Token due diligence returns up to 106 KPIs and 9 scores across security and performance on 21 chains, including Base and Ethereum. No API key is needed.</p>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="which-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="which-heading" class="mv-h2 mb-4">Which endpoint gives which score</h2>
+                <div class="x402-table-wrap"><table class="x402-table">
+                <thead><tr><th scope="col">Need</th><th scope="col">Endpoint</th><th scope="col" class="x402-col-price">Price per call</th><th scope="col">Chains</th><th scope="col">Scores</th></tr></thead><tbody>
+                <tr><th scope="row">On-chain security score for one token</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-security/compact</code></td><td class="x402-col-price" data-label="Price per call">$0.10 USDC</td><td data-label="Chains">Base, Ethereum, Robinhood Chain</td><td data-label="Scores">Security scores from 0 to 100, a verdict and a short summary</td></tr>
+                <tr><th scope="row">Security and performance scores</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-due-diligence/scorecard</code></td><td class="x402-col-price" data-label="Price per call">$0.10 USDC</td><td data-label="Chains">21 chains, 16 of them EVM</td><td data-label="Scores">Up to 106 KPIs and 9 scores from 0 to 100</td></tr>
+                <tr><th scope="row">Scores plus analyst verdict</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-due-diligence/compact</code></td><td class="x402-col-price" data-label="Price per call">$0.15 USDC</td><td data-label="Chains">21 chains, 16 of them EVM</td><td data-label="Scores">Scorecard plus verdict: strong signal, watch, weak or red flag</td></tr>
+                </tbody></table></div>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">The free Token Checker sample lists four security scores: protocol security, holder power structure, liquidity resilience and the final security score.</p>
+<p class="mv-body break-words [overflow-wrap:anywhere]">The 9 due diligence scores are defined publicly at <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/scores" target="_blank" rel="noopener noreferrer">https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/scores</a>.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="input-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="input-heading" class="mv-h2 mb-4">Input</h2>
+<p class="mv-body break-words [overflow-wrap:anywhere]">Both products need <code>chain</code> and <code>contract_address</code>. The Token Checker accepts <code>base</code>, <code>eth</code> and <code>robinhood</code>. Due diligence accepts 21 chain identifiers, including <code>base</code> and <code>eth</code>.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="limits-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="limits-heading" class="mv-h2 mb-4">Limits</h2>
+            <ul class="x402-points">
+                <li>Full on-chain security checks with a verdict run on Base, Ethereum and Robinhood Chain, with more EVM chains to follow.</li>
+                <li>A bought answer may come from a run finished up to 15 minutes earlier; the body says so in <code>is_cached</code> and <code>cache_age_seconds</code>.</li>
+                <li>A score is a reading of the token, not a recommendation to buy or sell.</li>
+            </ul>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">FAQ</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="mv-h3 mb-2">Is there a token risk score API for Base and Ethereum?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. The Token Checker scores one token on Base, Ethereum or Robinhood Chain from 0 to 100 for on-chain security, for $0.10 USDC per call over x402.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Does the score cover performance as well as security?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">The Token Checker covers on-chain security. The due diligence scorecard adds performance KPIs and scores, such as trend, momentum, liquidity and relative strength.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Can an agent get the score without an API key?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. The agent pays per call in USDC on Base over x402 v2. There is no API key and no subscription.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Where are the score definitions?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Score definitions: https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/scores. KPI definitions: https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/kpis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading" class="mv-h2 mb-4">Related pages</h2>
+                <ul class="x402-related">
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-security-api/">x402 Token Security API</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-due-diligence-api/">x402 Token Due Diligence API</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/check-base-token-honeypot-api/">Is there an API to check if a Base token is a honeypot?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/on-chain-holder-concentration-data-per-call/">What on-chain holder concentration data can an agent buy per call?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-crypto-data-endpoints-on-base/">Which x402 data endpoints on Base does Messy Virgo offer?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/tools.html">Tools</a></li>
+                </ul>
+                <p class="mv-body mt-4">None of these tools is investment advice. Data is best effort and can be wrong, delayed or incomplete. Messy Virgo and its team may hold tokens that these products rate.</p>
+            </div>
+        </section>
+    </main>
+
+    {% include "partials/footer.njk" %}
+    <script src="/js/main.js" defer></script>
+</body>
+</html>
