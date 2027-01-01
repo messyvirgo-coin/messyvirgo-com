@@ -28,12 +28,16 @@
 
 .x402-answer {
     line-height: 1.7;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 .x402-points {
     display: inline-block;
-    max-width: 44rem;
+    max-width: min(44rem, 100%);
     text-align: left;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 .x402-points,
@@ -43,11 +47,23 @@
     list-style: disc;
     color: var(--mv-text-secondary);
     line-height: 1.7;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 .x402-points li + li,
-.x402-related li + li {
+.x402-related li + li,
+.x402-steps li + li {
     margin-top: 0.5rem;
+}
+
+.x402-steps {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+    list-style: decimal;
+    color: var(--mv-text-secondary);
+    line-height: 1.7;
 }
 
 .x402-table-wrap {
@@ -80,6 +96,13 @@
 .x402-table tbody th {
     color: var(--mv-text-primary);
     font-weight: 600;
+}
+
+.x402-table .x402-col-price {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+    min-width: 7.5rem;
 }
 
 .x402-sample-title {
@@ -172,6 +195,11 @@
         text-transform: uppercase;
         letter-spacing: 0.04em;
         color: var(--mv-text-muted);
+    }
+
+    .x402-table .x402-col-price {
+        min-width: 0;
+        white-space: nowrap;
     }
 
     .x402-code {

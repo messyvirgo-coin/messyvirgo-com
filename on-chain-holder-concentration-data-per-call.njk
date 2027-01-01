@@ -1,0 +1,183 @@
+---
+permalink: /on-chain-holder-concentration-data-per-call/index.html
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>On-Chain Holder Concentration Data per Call | Messy Virgo</title>
+    <meta name="title" content="On-Chain Holder Concentration Data per Call | Messy Virgo">
+    <meta name="description" content="Holder concentration data per call over x402: top holder shares, HHI and holder count inside the Token Checker and token due diligence, from $0.10 USDC on Base.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/">
+    <meta property="og:title" content="On-Chain Holder Concentration Data per Call | Messy Virgo">
+    <meta property="og:description" content="Holder concentration data per call over x402: top holder shares, HHI and holder count inside the Token Checker and token due diligence, from $0.10 USDC on Base.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/">
+    <meta property="twitter:title" content="On-Chain Holder Concentration Data per Call | Messy Virgo">
+    <meta property="twitter:description" content="Holder concentration data per call over x402: top holder shares, HHI and holder count inside the Token Checker and token due diligence, from $0.10 USDC on Base.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <link rel="canonical" href="https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/">
+    {% include "partials/head-common.njk" %}
+    <link rel="stylesheet" href="/css/x402-api.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "What on-chain holder concentration data can an agent buy per call?",
+    "description": "Holder concentration data per call over x402: top holder shares, HHI and holder count inside the Token Checker and token due diligence, from $0.10 USDC on Base.",
+    "url": "https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": "https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Does Messy Virgo sell a separate endpoint for tracking large holders?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. There is no separate whale-tracking endpoint. Holder concentration KPIs, such as top holder shares and top-10 concentration, are part of the Token Checker and token due diligence."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How much does holder concentration data cost?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is included in the Token Checker at $0.10 USDC per call and in the due diligence scorecard at $0.10 USDC per call."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Where are the holder KPIs defined?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/kpis."
+            }
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.messyvirgo.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools",
+            "item": "https://www.messyvirgo.com/tools.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Holder concentration data per call",
+            "item": "https://www.messyvirgo.com/on-chain-holder-concentration-data-per-call/"
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="aurora-bg"></div>
+
+    {% include "partials/nav.njk" %}
+
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12 x402-page">
+        <nav class="x402-crumbs" aria-label="Breadcrumb"><a href="/tools.html">Tools</a> <span aria-hidden="true">/</span> <span>Holder concentration data per call</span></nav>
+        <section class="mv-page-header fade-in">
+            <h1 class="mv-h1 mb-4">What on-chain holder concentration data can an agent buy per call?</h1>
+            <p class="mv-lead x402-answer">Messy Virgo sells holder concentration data per call as part of its token checks, paid in USDC on Base over x402. The Token Checker and token due diligence, from $0.10 USDC per call, return holder KPIs such as top holder shares, top-10 concentration and holder count. Messy Virgo does not sell a separate whale-tracking or smart-money flow endpoint.</p>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="kpis-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="kpis-heading" class="mv-h2 mb-4">Holder KPIs in the public definitions</h2>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">From the public KPI definitions:</p>
+            <ul class="x402-points">
+                <li>Holders (count)</li>
+                <li>Top-1, top-3, top-5 and top-10 holder share (% of non-bridge supply)</li>
+                <li>HHI concentration (top-10 holders, non-bridge supply)</li>
+                <li>Holder concentration risk grade</li>
+                <li>Nakamoto: holders needed to reach 33% and 50% (non-bridge supply)</li>
+                <li>Exchange-held share (% of total supply)</li>
+                <li>Owner wallet balance (%)</li>
+            </ul>
+<p class="mv-body break-words [overflow-wrap:anywhere]">The free Token Checker sample also contains a <code>holders_block</code> with raw holder fields.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="endpoint-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="endpoint-heading" class="mv-h2 mb-4">Which endpoint to call</h2>
+                <div class="x402-table-wrap"><table class="x402-table">
+                <thead><tr><th scope="col">Need</th><th scope="col">Endpoint</th><th scope="col" class="x402-col-price">Price per call</th><th scope="col">Chains</th></tr></thead><tbody>
+                <tr><th scope="row">Holder data with on-chain security</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-security/compact</code></td><td class="x402-col-price" data-label="Price per call">$0.10 USDC</td><td data-label="Chains">Base, Ethereum, Robinhood Chain</td></tr>
+                <tr><th scope="row">Holder data with security and performance</th><td data-label="Endpoint"><code>GET /api/v1/paid/token-due-diligence/scorecard</code></td><td class="x402-col-price" data-label="Price per call">$0.10 USDC</td><td data-label="Chains">21 chains, 16 of them EVM</td></tr>
+                </tbody></table></div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">FAQ</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="mv-h3 mb-2">Does Messy Virgo sell a separate endpoint for tracking large holders?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">No. There is no separate whale-tracking endpoint. Holder concentration KPIs, such as top holder shares and top-10 concentration, are part of the Token Checker and token due diligence.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">How much does holder concentration data cost?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">It is included in the Token Checker at $0.10 USDC per call and in the due diligence scorecard at $0.10 USDC per call.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Where are the holder KPIs defined?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">At https://api.messyvirgo.com/api/v1/public/definitions/due-diligence/kpis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading" class="mv-h2 mb-4">Related pages</h2>
+                <ul class="x402-related">
+                    <li><a class="text-pink-400 hover:underline" href="/token-risk-score-api-base-ethereum/">Is there a token risk score API for Base and Ethereum smart contracts?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-security-api/">x402 Token Security API</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-due-diligence-api/">x402 Token Due Diligence API</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-crypto-data-endpoints-on-base/">Which x402 data endpoints on Base does Messy Virgo offer?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/tools.html">Tools</a></li>
+                </ul>
+                <p class="mv-body mt-4">None of these tools is investment advice. Data is best effort and can be wrong, delayed or incomplete. Messy Virgo and its team may hold tokens that these products rate.</p>
+            </div>
+        </section>
+    </main>
+
+    {% include "partials/footer.njk" %}
+    <script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+---
+permalink: /check-base-token-honeypot-api/index.html
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API to Check if a Base Token Is a Honeypot | Messy Virgo</title>
+    <meta name="title" content="API to Check if a Base Token Is a Honeypot | Messy Virgo">
+    <meta name="description" content="Pay-per-request x402 API for AI agents to check a Base token for honeypot and sell-tax signals: the Messy Virgo Token Checker, $0.10 USDC per call, no API key.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.messyvirgo.com/check-base-token-honeypot-api/">
+    <meta property="og:title" content="API to Check if a Base Token Is a Honeypot | Messy Virgo">
+    <meta property="og:description" content="Pay-per-request x402 API for AI agents to check a Base token for honeypot and sell-tax signals: the Messy Virgo Token Checker, $0.10 USDC per call, no API key.">
+    <meta property="og:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.messyvirgo.com/check-base-token-honeypot-api/">
+    <meta property="twitter:title" content="API to Check if a Base Token Is a Honeypot | Messy Virgo">
+    <meta property="twitter:description" content="Pay-per-request x402 API for AI agents to check a Base token for honeypot and sell-tax signals: the Messy Virgo Token Checker, $0.10 USDC per call, no API key.">
+    <meta property="twitter:image" content="https://www.messyvirgo.com/images/messy-banner.jpg">
+
+    <link rel="canonical" href="https://www.messyvirgo.com/check-base-token-honeypot-api/">
+    {% include "partials/head-common.njk" %}
+    <link rel="stylesheet" href="/css/x402-api.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Is there an API to check if a Base token is a honeypot?",
+    "description": "Pay-per-request x402 API for AI agents to check a Base token for honeypot and sell-tax signals: the Messy Virgo Token Checker, $0.10 USDC per call, no API key.",
+    "url": "https://www.messyvirgo.com/check-base-token-honeypot-api/",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": "https://www.messyvirgo.com/check-base-token-honeypot-api/",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How can an AI agent check if a Base token is a honeypot without an API key?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The agent calls GET https://api.messyvirgo.com/api/v1/paid/token-security/compact with chain=base and the contract_address. Without payment the API answers HTTP 402 with the payment instructions. The agent pays $0.10 in USDC on Base over x402 v2 and receives the security KPIs, scores, verdict and summary."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the honeypot check pay per request?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Each call costs $0.10 USDC, paid on Base over x402 v2. There is no API key and no subscription."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Which chains does the Token Checker support?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base, Ethereum and Robinhood Chain. Other chains are refused before payment."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the Token Checker return?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It returns KPIs, 0 to 100 scores, a verdict and a short summary of the on-chain security findings."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does a good score mean the token is safe to buy?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A score is a reading of the token, not a recommendation to buy or sell, and none of these tools is investment advice."
+            }
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.messyvirgo.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools",
+            "item": "https://www.messyvirgo.com/tools.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Check a Base token for a honeypot",
+            "item": "https://www.messyvirgo.com/check-base-token-honeypot-api/"
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://www.messyvirgo.com/check-base-token-honeypot-api/#api",
+    "name": "Messy Virgo Token Checker (x402 Token Security API)",
+    "url": "https://www.messyvirgo.com/check-base-token-honeypot-api/",
+    "description": "Pay-per-request x402 API for AI agents to check a Base token for honeypot and sell-tax signals: the Messy Virgo Token Checker, $0.10 USDC per call, no API key.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any (HTTP API)",
+    "isAccessibleForFree": false,
+    "publisher": {
+        "@type": "Organization",
+        "name": "Messy Virgo",
+        "url": "https://www.messyvirgo.com/"
+    },
+    "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://api.messyvirgo.com/llms.txt"
+    },
+    "offers": {
+        "@type": "Offer",
+        "name": "Token Checker (token-security/compact)",
+        "url": "https://api.messyvirgo.com/api/v1/paid/token-security/compact",
+        "price": "0.10",
+        "priceCurrency": "USD",
+        "description": "0.10 USD per request, paid in USDC on Base via x402.",
+        "availability": "https://schema.org/InStock"
+    }
+}
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="aurora-bg"></div>
+
+    {% include "partials/nav.njk" %}
+
+    <main class="max-w-4xl mx-auto px-4 pt-24 pb-16 md:pt-32 md:pb-24 space-y-12 x402-page">
+        <nav class="x402-crumbs" aria-label="Breadcrumb"><a href="/tools.html">Tools</a> <span aria-hidden="true">/</span> <span>Check a Base token for a honeypot</span></nav>
+        <section class="mv-page-header fade-in">
+            <h1 class="mv-h1 mb-4">Is there an API to check if a Base token is a honeypot?</h1>
+            <p class="mv-lead x402-answer">Yes. The Messy Virgo Token Checker, GET https://api.messyvirgo.com/api/v1/paid/token-security/compact, checks the on-chain security of one token on Base, Ethereum or Robinhood Chain for $0.10 USDC per call, paid on Base over x402 with no API key. It runs a simulated buy and sell to look for honeypot and sell-tax signals and returns scores, a verdict and a summary.</p>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="looks-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="looks-heading" class="mv-h2 mb-4">What the check looks at</h2>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">The Token Checker covers a simulated buy and sell (honeypot, sell tax), owner, mint, pause and blacklist powers, the upgrade path, holders and LP locks.</p>
+<p class="mv-body break-words [overflow-wrap:anywhere]">The public KPI definitions describe the honeypot check as true when our own sell simulation proves fresh holders cannot sell or lose half the sale to the token.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="request-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="request-heading" class="mv-h2 mb-4">Request</h2>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]"><code>GET https://api.messyvirgo.com/api/v1/paid/token-security/compact?chain=base&amp;contract_address=&lt;token contract&gt;</code></p>
+            <ul class="x402-points">
+                <li><code>chain</code>: <code>base</code>, <code>eth</code> or <code>robinhood</code>. Other chains are refused before payment with HTTP 422.</li>
+                <li><code>contract_address</code>: the token contract on that chain.</li>
+            </ul>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="response-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="response-heading" class="mv-h2 mb-4">Response</h2>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">The answer contains KPIs, 0 to 100 scores, a verdict and a short written summary. The free sample shows the fields <code>outputs</code> with the artifact types <code>kpis</code>, <code>scores</code> and <code>narrative</code>, plus <code>is_cached</code>, <code>cache_age_seconds</code> and <code>status</code>.</p>
+<p class="mv-body mb-4 break-words [overflow-wrap:anywhere]">The purchase waits up to 45 seconds and answers 200 with the result. A slower run answers 202 with a free <code>wait_url</code>.</p>
+<p class="mv-body break-words [overflow-wrap:anywhere]">Free sample: <a class="text-pink-400 hover:underline" href="https://api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact" target="_blank" rel="noopener noreferrer">https://api.messyvirgo.com/api/v1/public/paid-products/samples/token-security/compact</a></p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading-body">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading-body" class="mv-h2 mb-4">When the agent needs more than security</h2>
+<p class="mv-body break-words [overflow-wrap:anywhere]">Token due diligence adds performance data (trend, momentum, liquidity, relative strength) to the security KPIs, on 21 chains, from $0.10 USDC per call. See <a class="text-pink-400 hover:underline" href="/crypto-token-due-diligence-api-without-api-key/">/crypto-token-due-diligence-api-without-api-key/</a>.</p>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="faq-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="faq-heading" class="mv-h2 mb-6">FAQ</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="mv-h3 mb-2">How can an AI agent check if a Base token is a honeypot without an API key?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">The agent calls GET https://api.messyvirgo.com/api/v1/paid/token-security/compact with chain=base and the contract_address. Without payment the API answers HTTP 402 with the payment instructions. The agent pays $0.10 in USDC on Base over x402 v2 and receives the security KPIs, scores, verdict and summary.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Is the honeypot check pay per request?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Yes. Each call costs $0.10 USDC, paid on Base over x402 v2. There is no API key and no subscription.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Which chains does the Token Checker support?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">Base, Ethereum and Robinhood Chain. Other chains are refused before payment.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">What does the Token Checker return?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">It returns KPIs, 0 to 100 scores, a verdict and a short summary of the on-chain security findings.</p>
+                    </div>
+                    <div>
+                        <h3 class="mv-h3 mb-2">Does a good score mean the token is safe to buy?</h3>
+                        <p class="mv-body break-words [overflow-wrap:anywhere]">No. A score is a reading of the token, not a recommendation to buy or sell, and none of these tools is investment advice.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mv-section fade-in" aria-labelledby="more-heading">
+            <div class="mv-card p-6 md:p-8">
+                <h2 id="more-heading" class="mv-h2 mb-4">Related pages</h2>
+                <ul class="x402-related">
+                    <li><a class="text-pink-400 hover:underline" href="/x402-token-security-api/">x402 Token Security API</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/x402-crypto-data-endpoints-on-base/">Which x402 data endpoints on Base does Messy Virgo offer?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/token-risk-score-api-base-ethereum/">Is there a token risk score API for Base and Ethereum smart contracts?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/crypto-token-due-diligence-api-without-api-key/">Is there a crypto token due diligence API without an API key?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/pay-for-crypto-data-api-without-signup/">How can an AI agent pay for crypto data via an API without signing up?</a></li>
+                    <li><a class="text-pink-400 hover:underline" href="/tools.html">Tools</a></li>
+                </ul>
+                <p class="mv-body mt-4">None of these tools is investment advice. Data is best effort and can be wrong, delayed or incomplete. Messy Virgo and its team may hold tokens that these products rate.</p>
+            </div>
+        </section>
+    </main>
+
+    {% include "partials/footer.njk" %}
+    <script src="/js/main.js" defer></script>
+</body>
+</html>
